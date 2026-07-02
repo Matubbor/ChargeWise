@@ -1,0 +1,24 @@
+<section class="admin-page">
+  <div class="container">
+    <div class="admin-header"><div><span class="eyebrow">Customer operations</span><h1>Booking <span>control.</span></h1><p>Monitor every charging session and keep network operations moving.</p></div><div class="filter"><label for="status-filter">Status</label><select id="status-filter" [ngModel]="filter()" (ngModelChange)="filter.set($event); load()"><option value="">All bookings</option>@for (status of statuses; track status) { <option [value]="status">{{ status }}</option> }</select></div></div>
+    @if (notice()) { <div class="form-message success" role="status">{{ notice() }}</div> }
+    @if (error() && bookings().length) { <div class="form-message error" role="alert">{{ error() }}</div> }
+    @if (loading() || (!bookings().length && error()) || !bookings().length) {
+      <app-feedback [loading]="loading()" [error]="bookings().length ? '' : error()" [empty]="!loading() && !error() && !bookings().length" emptyTitle="No bookings found" emptyText="There are no bookings in this status." />
+    } @else {
+      <div class="booking-grid">
+        @for (booking of bookings(); track booking._id) {
+          <article class="operation-card">
+            <div class="card-top"><span class="booking-id">#{{ booking._id.slice(-8).toUpperCase() }}</span><span class="status" [attr.data-status]="booking.status">{{ booking.status }}</span></div>
+            <h2>{{ booking.stationName || booking.portId }}</h2><p class="driver">{{ userName(booking) }} <span>{{ userEmail(booking) }}</span></p>
+            <div class="schedule"><div><span>Date</span><strong>{{ booking.bookingDate | date:'d MMM y' }}</strong></div><div><span>Session</span><strong>{{ booking.startTime }}–{{ booking.endTime }}</strong></div><div><span>Vehicle</span><strong>{{ booking.vehicleRegistration }}</strong></div><div><span>Est. cost</span><strong>{{ booking.estimatedCost || 0 | currency:'GBP' }}</strong></div></div>
+            <div class="operation-actions">
+              <div class="field"><label [for]="'status-' + booking._id">Update status</label><select [id]="'status-' + booking._id" [ngModel]="booking.status" (ngModelChange)="update(booking, $event)" [disabled]="actionId() === booking._id">@for (status of statuses; track status) { <option [value]="status">{{ status }}</option> }</select></div>
+              <button class="btn btn-danger btn-small" type="button" (click)="remove(booking)" [disabled]="actionId() === booking._id || booking.status === 'Cancelled'">{{ actionId() === booking._id ? 'Working…' : 'Cancel booking' }}</button>
+            </div>
+          </article>
+        }
+      </div>
+    }
+  </div>
+</section>

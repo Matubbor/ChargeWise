@@ -1,0 +1,12 @@
+<section class="verification-page">
+  <div class="verification-card">
+    @if (loading()) { <span class="spinner"></span> } @else { <span class="result-icon" [class.success]="success()">{{ success() ? '✓' : '!' }}</span> }
+    <span class="eyebrow">Account verification</span>
+    <h1>{{ loading() ? 'One moment.' : (success() ? 'You’re verified.' : 'Link not verified.') }}</h1>
+    <p>{{ message() }}</p>
+    @if (!loading()) {
+      @if (success()) { <a class="btn btn-primary" routerLink="/login">Continue to login</a> }
+      @else { <a class="btn btn-secondary" routerLink="/resend-verification">Request a new link</a> }
+    }
+  </div>
+</section>

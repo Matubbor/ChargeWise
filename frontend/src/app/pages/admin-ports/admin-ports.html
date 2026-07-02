@@ -1,0 +1,55 @@
+<section class="admin-page">
+  <div class="container">
+    <div class="admin-header"><div><span class="eyebrow">Network operations</span><h1>Port <span>control.</span></h1><p>Create, maintain and retire charging assets across the live ChargeWise network.</p></div><button class="btn btn-primary" type="button" (click)="editorOpen() ? editorOpen.set(false) : openCreate()">{{ editorOpen() ? 'Close editor' : '+ Add port' }}</button></div>
+    @if (notice()) { <div class="form-message success" role="status">{{ notice() }}</div> }
+    @if (error() && ports().length) { <div class="form-message error" role="alert">{{ error() }}</div> }
+
+    @if (editorOpen()) {
+      <form class="editor panel" [formGroup]="form" (ngSubmit)="save()" novalidate>
+        <div class="editor-heading"><div><span class="eyebrow">{{ editing() ? 'Edit existing asset' : 'New network asset' }}</span><h2>{{ editing() ? editing()?.stationName : 'Add charging port' }}</h2></div><span>Required fields are validated before submission.</span></div>
+        <div class="form-grid">
+          <div class="field"><label for="portId">Port ID *</label><input id="portId" formControlName="portId" placeholder="PORT-101"></div>
+          <div class="field"><label for="stationId">Station ID *</label><input id="stationId" formControlName="stationId" placeholder="STATION-21"></div>
+          <div class="field full"><label for="stationName">Station name *</label><input id="stationName" formControlName="stationName" placeholder="ChargeWise Central"></div>
+          <div class="field"><label for="operator">Operator</label><input id="operator" formControlName="operator"></div>
+          <div class="field"><label for="address">Address</label><input id="address" formControlName="address"></div>
+          <div class="field"><label for="city">City *</label><input id="city" formControlName="city"></div>
+          <div class="field"><label for="postcode">Postcode</label><input id="postcode" formControlName="postcode"></div>
+          <div class="field"><label for="county">County</label><input id="county" formControlName="county"></div>
+          <div class="field"><label for="portNumber">Port number</label><input id="portNumber" type="number" formControlName="portNumber"></div>
+          <div class="field"><label for="longitude">Longitude *</label><input id="longitude" type="number" step="any" formControlName="longitude"></div>
+          <div class="field"><label for="latitude">Latitude *</label><input id="latitude" type="number" step="any" formControlName="latitude"></div>
+          <div class="field"><label for="connectorType">Connector *</label><select id="connectorType" formControlName="connectorType"><option>CCS</option><option>CHAdeMO</option><option>Type 2</option><option>Type 1</option></select></div>
+          <div class="field"><label for="chargerType">Charger type *</label><select id="chargerType" formControlName="chargerType"><option>Slow</option><option>Fast</option><option>Rapid</option><option>Ultra-Rapid</option></select></div>
+          <div class="field"><label for="powerKw">Power (kW) *</label><input id="powerKw" type="number" min="1" formControlName="powerKw"></div>
+          <div class="field"><label for="pricePerKwh">Price per kWh (£) *</label><input id="pricePerKwh" type="number" min="0" step=".01" formControlName="pricePerKwh"></div>
+          <div class="field"><label for="availabilityStatus">Status *</label><select id="availabilityStatus" formControlName="availabilityStatus"><option>Available</option><option>Reserved</option><option>In Use</option><option>Out of Service</option></select></div>
+          <div class="field"><label for="estimatedWaitMinutes">Wait (minutes)</label><input id="estimatedWaitMinutes" type="number" min="0" formControlName="estimatedWaitMinutes"></div>
+          <div class="field"><label for="openTime">Opening hours</label><input id="openTime" formControlName="openTime"></div>
+          <div class="field"><label for="maxStayMinutes">Maximum stay (minutes)</label><input id="maxStayMinutes" type="number" formControlName="maxStayMinutes"></div>
+          <div class="field"><label for="rating">Rating</label><input id="rating" type="number" min="0" max="5" step=".1" formControlName="rating"></div>
+          <div class="field"><label for="reviewCount">Review count</label><input id="reviewCount" type="number" min="0" formControlName="reviewCount"></div>
+          <div class="field full"><label for="amenities">Amenities (comma separated)</label><input id="amenities" formControlName="amenities" placeholder="Cafe, Toilets, Wi-Fi"></div>
+          <div class="field full"><label for="paymentMethods">Payment methods (comma separated)</label><input id="paymentMethods" formControlName="paymentMethods" placeholder="Card, Contactless, App"></div>
+          <div class="field full"><label for="supportedVehicleTypes">Supported vehicles (comma separated)</label><input id="supportedVehicleTypes" formControlName="supportedVehicleTypes" placeholder="Car, Van"></div>
+          <label class="check-field"><input type="checkbox" formControlName="bookingRequired"> Booking required</label><label class="check-field"><input type="checkbox" formControlName="isActive"> Active port</label>
+        </div>
+        <div class="editor-actions"><button type="button" class="btn btn-secondary" (click)="editorOpen.set(false)">Cancel</button><button type="submit" class="btn btn-primary" [disabled]="saving()">{{ saving() ? 'Saving…' : (editing() ? 'Save changes' : 'Create port') }}</button></div>
+      </form>
+    }
+
+    <div class="inventory-bar"><div><h2>Live inventory</h2><span>{{ ports().length }} ports loaded</span></div><form (ngSubmit)="load(search.value)"><label class="sr-only" for="admin-search">Search inventory</label><input id="admin-search" [formControl]="search" placeholder="Search station or city"><button class="btn btn-secondary btn-small">Search</button></form></div>
+    @if (loading() || (!ports().length && error()) || !ports().length) {
+      <app-feedback [loading]="loading()" [error]="ports().length ? '' : error()" [empty]="!loading() && !error() && !ports().length" emptyTitle="No ports found" emptyText="Add a port or change the inventory search." />
+    } @else {
+      <div class="admin-port-grid">@for (port of ports(); track port._id || port.portId) {
+        <article class="admin-port-card">
+          <div class="asset-top"><span class="asset-id">{{ port.portId }}</span><span class="status" [attr.data-status]="port.availabilityStatus">{{ port.availabilityStatus }}</span></div>
+          <h3>{{ port.stationName }}</h3><p>{{ port.address }}, {{ port.city }}</p>
+          <div class="asset-specs"><span><small>POWER</small>{{ port.powerKw }} kW</span><span><small>PRICE</small>{{ port.pricePerKwh || 0 | currency:'GBP' }}/kWh</span><span><small>CONNECTOR</small>{{ port.connectorType }}</span></div>
+          <div class="asset-actions"><button class="btn btn-secondary btn-small" type="button" (click)="openEdit(port)">Edit</button><button class="btn btn-danger btn-small" type="button" (click)="remove(port)" [disabled]="deletingId() === port.portId">{{ deletingId() === port.portId ? 'Deleting…' : 'Delete' }}</button></div>
+        </article>
+      }</div>
+    }
+  </div>
+</section>

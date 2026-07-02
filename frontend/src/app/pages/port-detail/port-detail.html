@@ -1,0 +1,40 @@
+<section class="page detail-page">
+  <div class="container">
+    <a routerLink="/ports" class="back-link">← Back to charging ports</a>
+    @if (loading() || error() || !port()) {
+      <app-feedback [loading]="loading()" [error]="error()" [empty]="!loading() && !error() && !port()" />
+    } @else if (port(); as item) {
+      <div class="detail-hero">
+        <div class="detail-copy">
+          <span class="eyebrow">{{ item.operator || 'ChargeWise network' }}</span>
+          <h1>{{ item.stationName }}</h1>
+          <p>{{ item.address }}{{ item.address && item.city ? ', ' : '' }}{{ item.city }} {{ item.postcode }}</p>
+          <div class="detail-badges"><span class="status" [attr.data-status]="item.availabilityStatus">{{ item.availabilityStatus }}</span><span>★ {{ item.rating || 0 | number:'1.1-1' }} · {{ item.reviewCount || 0 }} reviews</span></div>
+        </div>
+        <div class="charger-stage" aria-hidden="true"><div class="charger-unit"><span>⚡</span><small>{{ item.powerKw || 0 }} kW</small></div><div class="stage-line"></div></div>
+      </div>
+
+      <div class="detail-grid">
+        <div class="detail-main">
+          <section class="panel"><span class="eyebrow">Charging performance</span><h2>Built for the journey ahead.</h2>
+            <div class="performance-grid"><div><span>Power delivery</span><strong>{{ item.powerKw || 0 }} kW</strong></div><div><span>Connector</span><strong>{{ item.connectorType || 'Not specified' }}</strong></div><div><span>Charger type</span><strong>{{ item.chargerType || 'Not specified' }}</strong></div><div><span>Estimated wait</span><strong>{{ item.estimatedWaitMinutes || 0 }} min</strong></div></div>
+          </section>
+          <section class="panel"><span class="eyebrow">At this location</span><h3>Amenities</h3>
+            @if (item.amenities?.length) { <div class="chip-list">@for (amenity of item.amenities; track amenity) { <span>✓ {{ amenity }}</span> }</div> } @else { <p class="muted">No amenities have been listed for this location.</p> }
+            <h3>Supported vehicles</h3>
+            @if (item.supportedVehicleTypes?.length) { <div class="chip-list">@for (vehicle of item.supportedVehicleTypes; track vehicle) { <span>{{ vehicle }}</span> }</div> } @else { <p class="muted">Contact the operator for vehicle compatibility.</p> }
+          </section>
+        </div>
+        <aside class="booking-card">
+          <span class="eyebrow">Session pricing</span>
+          <div class="price"><strong>{{ item.pricePerKwh || 0 | currency:'GBP':'symbol':'1.2-2' }}</strong><span>per kWh</span></div>
+          <dl><div><dt>Port</dt><dd>#{{ item.portNumber || item.portId }}</dd></div><div><dt>Opening</dt><dd>{{ item.openTime || 'See operator' }}</dd></div><div><dt>Maximum stay</dt><dd>{{ item.maxStayMinutes ? item.maxStayMinutes + ' min' : 'Not listed' }}</dd></div><div><dt>Booking</dt><dd>{{ item.bookingRequired ? 'Required' : 'Available' }}</dd></div></dl>
+          @if (item.availabilityStatus === 'Available') {
+            <a class="btn btn-primary" [routerLink]="auth.isAuthenticated() ? ['/booking', item.portId] : ['/login']" [queryParams]="auth.isAuthenticated() ? null : { returnUrl: '/booking/' + item.portId }">Book this charger</a>
+          } @else { <button class="btn btn-disabled" disabled>Currently unavailable</button> }
+          <p class="secure-note">Secure booking through your ChargeWise account.</p>
+        </aside>
+      </div>
+    }
+  </div>
+</section>

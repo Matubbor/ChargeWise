@@ -1,0 +1,4973 @@
+[
+  {
+    "portId": "PORT001",
+    "stationId": "ST001",
+    "stationName": "VoltWay London Hub 1",
+    "operator": "VoltWay",
+    "address": "83 Victoria Road",
+    "city": "London",
+    "county": "Greater London",
+    "postcode": "E1 6AN",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.07769,
+        51.539112
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Rapid",
+    "powerKw": 150,
+    "pricePerKwh": 0.68,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Google Pay",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Car Wash",
+      "Toilets",
+      "CCTV",
+      "Cafe",
+      "Parking"
+    ],
+    "rating": 4.3,
+    "reviewCount": 59,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Motorbike",
+      "Van",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-19",
+    "lastUpdated": "2026-05-24T11:05:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT002",
+    "stationId": "ST001",
+    "stationName": "VoltWay Birmingham Hub 1",
+    "operator": "VoltWay",
+    "address": "188 Market Street",
+    "city": "Birmingham",
+    "county": "West Midlands",
+    "postcode": "B5 4BU",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.926208,
+        52.443206
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Type 2",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.57,
+    "availabilityStatus": "Out of Service",
+    "availableNow": false,
+    "estimatedWaitMinutes": 10,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "Google Pay",
+      "Contactless",
+      "App"
+    ],
+    "amenities": [
+      "Parking",
+      "Cafe",
+      "WiFi",
+      "Toilets",
+      "CCTV"
+    ],
+    "rating": 4.6,
+    "reviewCount": 405,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Motorbike"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-01-31",
+    "lastUpdated": "2026-05-04T16:56:00Z",
+    "isActive": false
+  },
+  {
+    "portId": "PORT003",
+    "stationId": "ST001",
+    "stationName": "VoltWay Manchester Hub 1",
+    "operator": "VoltWay",
+    "address": "64 Green Lane",
+    "city": "Manchester",
+    "county": "Greater Manchester",
+    "postcode": "M1 1AD",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.226853,
+        53.475097
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.89,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Google Pay",
+      "Contactless",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Parking",
+      "Supermarket",
+      "Car Wash"
+    ],
+    "rating": 4.3,
+    "reviewCount": 32,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Car",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-19",
+    "lastUpdated": "2026-05-25T17:13:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT004",
+    "stationId": "ST001",
+    "stationName": "VoltWay Leeds Hub 1",
+    "operator": "VoltWay",
+    "address": "89 Victoria Road",
+    "city": "Leeds",
+    "county": "West Yorkshire",
+    "postcode": "LS1 6AL",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.545026,
+        53.828417
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.44,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "App",
+      "Google Pay",
+      "Apple Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Cafe",
+      "Restaurant",
+      "CCTV",
+      "Wheelchair Access",
+      "Shopping Centre",
+      "Supermarket"
+    ],
+    "rating": 3.8,
+    "reviewCount": 201,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Motorbike",
+      "Van"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-04-16",
+    "lastUpdated": "2026-05-20T17:51:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT005",
+    "stationId": "ST002",
+    "stationName": "EcoCharge UK Glasgow Hub 2",
+    "operator": "EcoCharge UK",
+    "address": "130 Queen Street",
+    "city": "Glasgow",
+    "county": "Scotland",
+    "postcode": "G1 1XW",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -4.280243,
+        55.840979
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Rapid",
+    "powerKw": 100,
+    "pricePerKwh": 0.73,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 15,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Google Pay",
+      "RFID"
+    ],
+    "amenities": [
+      "WiFi",
+      "Wheelchair Access",
+      "CCTV",
+      "Cafe",
+      "Car Wash"
+    ],
+    "rating": 4.4,
+    "reviewCount": 197,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Car",
+      "Motorbike",
+      "Van",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-01-07",
+    "lastUpdated": "2026-05-20T09:21:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT006",
+    "stationId": "ST002",
+    "stationName": "EcoCharge UK Liverpool Hub 2",
+    "operator": "EcoCharge UK",
+    "address": "173 Church Road",
+    "city": "Liverpool",
+    "county": "Merseyside",
+    "postcode": "L1 8JQ",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.991506,
+        53.409914
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Type 2",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.92,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "Google Pay",
+      "RFID"
+    ],
+    "amenities": [
+      "Car Wash",
+      "CCTV",
+      "Restaurant",
+      "Shopping Centre",
+      "WiFi"
+    ],
+    "rating": 4.1,
+    "reviewCount": 385,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Car",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-03",
+    "lastUpdated": "2026-05-03T08:33:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT007",
+    "stationId": "ST002",
+    "stationName": "EcoCharge UK Bristol Hub 2",
+    "operator": "EcoCharge UK",
+    "address": "103 Market Street",
+    "city": "Bristol",
+    "county": "Bristol",
+    "postcode": "BS1 4ST",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.583927,
+        51.428545
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.61,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Apple Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Wheelchair Access",
+      "Restaurant",
+      "Supermarket",
+      "Shopping Centre",
+      "WiFi"
+    ],
+    "rating": 4.1,
+    "reviewCount": 43,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Motorbike",
+      "Car"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-02-24",
+    "lastUpdated": "2026-05-28T15:06:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT008",
+    "stationId": "ST002",
+    "stationName": "EcoCharge UK Sheffield Hub 2",
+    "operator": "EcoCharge UK",
+    "address": "192 Victoria Road",
+    "city": "Sheffield",
+    "county": "South Yorkshire",
+    "postcode": "S1 2HH",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.463997,
+        53.355799
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Standard",
+    "powerKw": 22,
+    "pricePerKwh": 0.44,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "Google Pay",
+      "App",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Car Wash",
+      "WiFi",
+      "Toilets"
+    ],
+    "rating": 4.4,
+    "reviewCount": 283,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-07",
+    "lastUpdated": "2026-05-09T10:30:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT009",
+    "stationId": "ST003",
+    "stationName": "RapidSpark Cardiff Hub 3",
+    "operator": "RapidSpark",
+    "address": "28 Mill Lane",
+    "city": "Cardiff",
+    "county": "Wales",
+    "postcode": "CF10 1EP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -3.176627,
+        51.494335
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.4,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 10,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "RFID",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Shopping Centre",
+      "CCTV",
+      "Parking",
+      "Restaurant"
+    ],
+    "rating": 4.4,
+    "reviewCount": 246,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Car"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-03-15",
+    "lastUpdated": "2026-05-11T14:54:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT010",
+    "stationId": "ST003",
+    "stationName": "RapidSpark Belfast Hub 3",
+    "operator": "RapidSpark",
+    "address": "95 Market Street",
+    "city": "Belfast",
+    "county": "Northern Ireland",
+    "postcode": "BT1 5GS",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -5.917112,
+        54.604918
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 250,
+    "pricePerKwh": 0.81,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 20,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Google Pay",
+      "RFID"
+    ],
+    "amenities": [
+      "Car Wash",
+      "Wheelchair Access",
+      "CCTV"
+    ],
+    "rating": 4.8,
+    "reviewCount": 141,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Car",
+      "Motorbike",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-12",
+    "lastUpdated": "2026-05-14T16:28:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT011",
+    "stationId": "ST003",
+    "stationName": "RapidSpark Newcastle Hub 3",
+    "operator": "RapidSpark",
+    "address": "134 Park Road",
+    "city": "Newcastle",
+    "county": "Tyne and Wear",
+    "postcode": "NE1 7RU",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.652688,
+        54.971555
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.37,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Apple Pay",
+      "App",
+      "Google Pay"
+    ],
+    "amenities": [
+      "Cafe",
+      "Toilets",
+      "Parking",
+      "WiFi",
+      "Restaurant"
+    ],
+    "rating": 4.2,
+    "reviewCount": 107,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-01-10",
+    "lastUpdated": "2026-05-28T17:27:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT012",
+    "stationId": "ST003",
+    "stationName": "RapidSpark Nottingham Hub 3",
+    "operator": "RapidSpark",
+    "address": "60 Victoria Road",
+    "city": "Nottingham",
+    "county": "Nottinghamshire",
+    "postcode": "NG1 2BY",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.166147,
+        52.963909
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Standard",
+    "powerKw": 22,
+    "pricePerKwh": 0.42,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "App",
+      "RFID",
+      "Contactless",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Parking",
+      "WiFi",
+      "Toilets",
+      "Shopping Centre",
+      "Supermarket",
+      "Cafe"
+    ],
+    "rating": 4.9,
+    "reviewCount": 116,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Van",
+      "Car",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-27",
+    "lastUpdated": "2026-05-14T10:52:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT013",
+    "stationId": "ST004",
+    "stationName": "GreenGrid Coventry Hub 1",
+    "operator": "GreenGrid",
+    "address": "80 Victoria Road",
+    "city": "Coventry",
+    "county": "West Midlands",
+    "postcode": "CV1 1LL",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.542977,
+        52.416411
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Type 2",
+    "chargerType": "Fast",
+    "powerKw": 50,
+    "pricePerKwh": 0.46,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "RFID",
+      "App"
+    ],
+    "amenities": [
+      "Restaurant",
+      "Cafe",
+      "Shopping Centre",
+      "Parking"
+    ],
+    "rating": 4.8,
+    "reviewCount": 188,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Van",
+      "Motorbike"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-03-19",
+    "lastUpdated": "2026-05-20T08:53:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT014",
+    "stationId": "ST004",
+    "stationName": "GreenGrid Brighton Hub 1",
+    "operator": "GreenGrid",
+    "address": "55 King Street",
+    "city": "Brighton",
+    "county": "East Sussex",
+    "postcode": "BN1 1UG",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.138501,
+        50.853989
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.41,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "RFID",
+      "Contactless"
+    ],
+    "amenities": [
+      "Toilets",
+      "Restaurant",
+      "Car Wash",
+      "Parking"
+    ],
+    "rating": 4.2,
+    "reviewCount": 169,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-14",
+    "lastUpdated": "2026-05-07T08:16:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT015",
+    "stationId": "ST004",
+    "stationName": "GreenGrid Oxford Hub 1",
+    "operator": "GreenGrid",
+    "address": "113 Mill Lane",
+    "city": "Oxford",
+    "county": "Oxfordshire",
+    "postcode": "OX1 1HS",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.237422,
+        51.740494
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "Type 2",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.42,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "RFID",
+      "Contactless",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Parking",
+      "Car Wash",
+      "Cafe",
+      "Restaurant"
+    ],
+    "rating": 3.8,
+    "reviewCount": 261,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Motorbike",
+      "Van"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-01-19",
+    "lastUpdated": "2026-05-07T12:45:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT016",
+    "stationId": "ST004",
+    "stationName": "GreenGrid Cambridge Hub 1",
+    "operator": "GreenGrid",
+    "address": "131 Church Road",
+    "city": "Cambridge",
+    "county": "Cambridgeshire",
+    "postcode": "CB2 1TN",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        0.08811,
+        52.217658
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.35,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 30,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "App",
+      "Apple Pay",
+      "RFID"
+    ],
+    "amenities": [
+      "Restaurant",
+      "Supermarket",
+      "Car Wash",
+      "Cafe",
+      "Parking"
+    ],
+    "rating": 4.1,
+    "reviewCount": 156,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car",
+      "Motorbike",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-04-30",
+    "lastUpdated": "2026-05-15T15:38:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT017",
+    "stationId": "ST005",
+    "stationName": "ChargeNest Reading Hub 2",
+    "operator": "ChargeNest",
+    "address": "151 Market Street",
+    "city": "Reading",
+    "county": "Berkshire",
+    "postcode": "RG1 1QH",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.956194,
+        51.489066
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 22,
+    "pricePerKwh": 0.45,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Contactless",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Car Wash",
+      "WiFi",
+      "Shopping Centre",
+      "Toilets"
+    ],
+    "rating": 5.0,
+    "reviewCount": 109,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Van",
+      "Motorbike"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-02-11",
+    "lastUpdated": "2026-05-03T16:27:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT018",
+    "stationId": "ST005",
+    "stationName": "ChargeNest Southampton Hub 2",
+    "operator": "ChargeNest",
+    "address": "125 Park Road",
+    "city": "Southampton",
+    "county": "Hampshire",
+    "postcode": "SO14 7DW",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.372447,
+        50.926222
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Type 2",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.35,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "App",
+      "RFID"
+    ],
+    "amenities": [
+      "Cafe",
+      "Parking",
+      "Shopping Centre",
+      "Restaurant",
+      "CCTV",
+      "Car Wash"
+    ],
+    "rating": 4.6,
+    "reviewCount": 87,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Car",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-20",
+    "lastUpdated": "2026-05-06T15:35:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT019",
+    "stationId": "ST005",
+    "stationName": "ChargeNest Leicester Hub 2",
+    "operator": "ChargeNest",
+    "address": "192 Mill Lane",
+    "city": "Leicester",
+    "county": "Leicestershire",
+    "postcode": "LE1 5YP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.141276,
+        52.606129
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Rapid",
+    "powerKw": 150,
+    "pricePerKwh": 0.66,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Google Pay",
+      "RFID",
+      "App"
+    ],
+    "amenities": [
+      "WiFi",
+      "Shopping Centre",
+      "Supermarket"
+    ],
+    "rating": 4.7,
+    "reviewCount": 401,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Taxi",
+      "Van",
+      "Car"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-02-05",
+    "lastUpdated": "2026-05-27T16:45:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT020",
+    "stationId": "ST005",
+    "stationName": "ChargeNest Milton Keynes Hub 2",
+    "operator": "ChargeNest",
+    "address": "155 Station Road",
+    "city": "Milton Keynes",
+    "county": "Buckinghamshire",
+    "postcode": "MK9 3EP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.789988,
+        52.058944
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.88,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "Google Pay",
+      "App",
+      "Contactless"
+    ],
+    "amenities": [
+      "CCTV",
+      "WiFi",
+      "Wheelchair Access"
+    ],
+    "rating": 4.3,
+    "reviewCount": 83,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Van",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-13",
+    "lastUpdated": "2026-05-13T11:20:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT021",
+    "stationId": "ST006",
+    "stationName": "PlugPoint London Hub 3",
+    "operator": "PlugPoint",
+    "address": "25 King Street",
+    "city": "London",
+    "county": "Greater London",
+    "postcode": "E1 6AN",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.039423,
+        51.547113
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Rapid",
+    "powerKw": 100,
+    "pricePerKwh": 0.68,
+    "availabilityStatus": "Out of Service",
+    "availableNow": false,
+    "estimatedWaitMinutes": 60,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Google Pay",
+      "Apple Pay",
+      "RFID",
+      "Contactless"
+    ],
+    "amenities": [
+      "CCTV",
+      "Shopping Centre",
+      "Wheelchair Access",
+      "Supermarket",
+      "WiFi"
+    ],
+    "rating": 4.8,
+    "reviewCount": 28,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Motorbike",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-16",
+    "lastUpdated": "2026-05-20T17:46:00Z",
+    "isActive": false
+  },
+  {
+    "portId": "PORT022",
+    "stationId": "ST006",
+    "stationName": "PlugPoint Birmingham Hub 3",
+    "operator": "PlugPoint",
+    "address": "130 Queen Street",
+    "city": "Birmingham",
+    "county": "West Midlands",
+    "postcode": "B5 4BU",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.904092,
+        52.494338
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Rapid",
+    "powerKw": 150,
+    "pricePerKwh": 0.73,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 20,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "RFID",
+      "Google Pay",
+      "App"
+    ],
+    "amenities": [
+      "Car Wash",
+      "Restaurant",
+      "Wheelchair Access"
+    ],
+    "rating": 4.4,
+    "reviewCount": 55,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Van",
+      "Taxi",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-24",
+    "lastUpdated": "2026-05-05T12:18:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT023",
+    "stationId": "ST006",
+    "stationName": "PlugPoint Manchester Hub 3",
+    "operator": "PlugPoint",
+    "address": "195 Queen Street",
+    "city": "Manchester",
+    "county": "Greater Manchester",
+    "postcode": "M1 1AD",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.253544,
+        53.469265
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.34,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "App",
+      "Google Pay"
+    ],
+    "amenities": [
+      "Toilets",
+      "Supermarket",
+      "Parking"
+    ],
+    "rating": 4.7,
+    "reviewCount": 413,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Van",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-05-15",
+    "lastUpdated": "2026-05-16T13:29:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT024",
+    "stationId": "ST006",
+    "stationName": "PlugPoint Leeds Hub 3",
+    "operator": "PlugPoint",
+    "address": "144 Park Road",
+    "city": "Leeds",
+    "county": "West Yorkshire",
+    "postcode": "LS1 6AL",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.550038,
+        53.780159
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 22,
+    "pricePerKwh": 0.38,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Contactless",
+      "App",
+      "RFID"
+    ],
+    "amenities": [
+      "Shopping Centre",
+      "CCTV",
+      "Supermarket",
+      "Car Wash",
+      "Restaurant"
+    ],
+    "rating": 3.9,
+    "reviewCount": 342,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Car",
+      "Van",
+      "Motorbike"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-05-17",
+    "lastUpdated": "2026-05-17T14:24:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT025",
+    "stationId": "ST007",
+    "stationName": "EV Harbour Glasgow Hub 1",
+    "operator": "EV Harbour",
+    "address": "71 Church Road",
+    "city": "Glasgow",
+    "county": "Scotland",
+    "postcode": "G1 1XW",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -4.229641,
+        55.840639
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Rapid",
+    "powerKw": 150,
+    "pricePerKwh": 0.64,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Apple Pay",
+      "Contactless",
+      "RFID",
+      "Google Pay"
+    ],
+    "amenities": [
+      "CCTV",
+      "Supermarket",
+      "Toilets",
+      "Restaurant"
+    ],
+    "rating": 4.5,
+    "reviewCount": 125,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-04-10",
+    "lastUpdated": "2026-05-04T08:14:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT026",
+    "stationId": "ST007",
+    "stationName": "EV Harbour Liverpool Hub 1",
+    "operator": "EV Harbour",
+    "address": "133 High Street",
+    "city": "Liverpool",
+    "county": "Merseyside",
+    "postcode": "L1 8JQ",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -3.022609,
+        53.377773
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.56,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 15,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "App",
+      "Apple Pay",
+      "RFID"
+    ],
+    "amenities": [
+      "Supermarket",
+      "Parking",
+      "Wheelchair Access",
+      "Cafe",
+      "Car Wash"
+    ],
+    "rating": 4.5,
+    "reviewCount": 149,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-01-19",
+    "lastUpdated": "2026-05-16T09:04:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT027",
+    "stationId": "ST007",
+    "stationName": "EV Harbour Bristol Hub 1",
+    "operator": "EV Harbour",
+    "address": "133 Green Lane",
+    "city": "Bristol",
+    "county": "Bristol",
+    "postcode": "BS1 4ST",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.554756,
+        51.482539
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Rapid",
+    "powerKw": 100,
+    "pricePerKwh": 0.68,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 30,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "App",
+      "Contactless",
+      "Google Pay",
+      "RFID"
+    ],
+    "amenities": [
+      "Restaurant",
+      "Wheelchair Access",
+      "Shopping Centre",
+      "WiFi"
+    ],
+    "rating": 3.8,
+    "reviewCount": 346,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-01-16",
+    "lastUpdated": "2026-05-20T08:35:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT028",
+    "stationId": "ST007",
+    "stationName": "EV Harbour Sheffield Hub 1",
+    "operator": "EV Harbour",
+    "address": "82 Green Lane",
+    "city": "Sheffield",
+    "county": "South Yorkshire",
+    "postcode": "S1 2HH",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.461129,
+        53.381541
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.59,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "RFID",
+      "Google Pay",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Supermarket",
+      "Car Wash",
+      "WiFi",
+      "Wheelchair Access",
+      "Parking",
+      "Toilets"
+    ],
+    "rating": 4.3,
+    "reviewCount": 73,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-07",
+    "lastUpdated": "2026-05-11T16:09:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT029",
+    "stationId": "ST008",
+    "stationName": "UrbanCharge Cardiff Hub 2",
+    "operator": "UrbanCharge",
+    "address": "28 Market Street",
+    "city": "Cardiff",
+    "county": "Wales",
+    "postcode": "CF10 1EP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -3.210768,
+        51.497811
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.49,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "App"
+    ],
+    "amenities": [
+      "WiFi",
+      "Wheelchair Access",
+      "Cafe",
+      "Toilets",
+      "Supermarket"
+    ],
+    "rating": 3.7,
+    "reviewCount": 419,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-02-07",
+    "lastUpdated": "2026-05-22T14:38:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT030",
+    "stationId": "ST008",
+    "stationName": "UrbanCharge Belfast Hub 2",
+    "operator": "UrbanCharge",
+    "address": "63 Victoria Road",
+    "city": "Belfast",
+    "county": "Northern Ireland",
+    "postcode": "BT1 5GS",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -5.934579,
+        54.616365
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Type 2",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 250,
+    "pricePerKwh": 0.94,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 15,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "Google Pay",
+      "App"
+    ],
+    "amenities": [
+      "CCTV",
+      "Shopping Centre",
+      "WiFi",
+      "Restaurant",
+      "Cafe"
+    ],
+    "rating": 4.7,
+    "reviewCount": 324,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Car",
+      "Motorbike",
+      "Van",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-02-19",
+    "lastUpdated": "2026-05-06T08:33:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT031",
+    "stationId": "ST008",
+    "stationName": "UrbanCharge Newcastle Hub 2",
+    "operator": "UrbanCharge",
+    "address": "184 Church Road",
+    "city": "Newcastle",
+    "county": "Tyne and Wear",
+    "postcode": "NE1 7RU",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.623188,
+        54.960303
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "Type 2",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.61,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "Google Pay"
+    ],
+    "amenities": [
+      "CCTV",
+      "Toilets",
+      "WiFi",
+      "Restaurant",
+      "Supermarket"
+    ],
+    "rating": 3.9,
+    "reviewCount": 50,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Van",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-19",
+    "lastUpdated": "2026-05-03T10:44:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT032",
+    "stationId": "ST008",
+    "stationName": "UrbanCharge Nottingham Hub 2",
+    "operator": "UrbanCharge",
+    "address": "117 Station Road",
+    "city": "Nottingham",
+    "county": "Nottinghamshire",
+    "postcode": "NG1 2BY",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.126345,
+        52.942472
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 22,
+    "pricePerKwh": 0.39,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "RFID",
+      "Google Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Cafe",
+      "WiFi",
+      "Wheelchair Access",
+      "Car Wash",
+      "Restaurant",
+      "Shopping Centre"
+    ],
+    "rating": 4.7,
+    "reviewCount": 163,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Motorbike",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-01",
+    "lastUpdated": "2026-05-01T10:29:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT033",
+    "stationId": "ST009",
+    "stationName": "VoltWay Coventry Hub 3",
+    "operator": "VoltWay",
+    "address": "18 Queen Street",
+    "city": "Coventry",
+    "county": "West Midlands",
+    "postcode": "CV1 1LL",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.541205,
+        52.425953
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Fast",
+    "powerKw": 50,
+    "pricePerKwh": 0.61,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "Contactless",
+      "App"
+    ],
+    "amenities": [
+      "Cafe",
+      "Wheelchair Access",
+      "Supermarket",
+      "Parking",
+      "WiFi",
+      "CCTV"
+    ],
+    "rating": 4.5,
+    "reviewCount": 83,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Car",
+      "Motorbike",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-24",
+    "lastUpdated": "2026-05-19T15:36:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT034",
+    "stationId": "ST009",
+    "stationName": "VoltWay Brighton Hub 3",
+    "operator": "VoltWay",
+    "address": "134 Market Street",
+    "city": "Brighton",
+    "county": "East Sussex",
+    "postcode": "BN1 1UG",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.165819,
+        50.851115
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.6,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Contactless",
+      "RFID",
+      "Google Pay"
+    ],
+    "amenities": [
+      "Cafe",
+      "WiFi",
+      "Car Wash"
+    ],
+    "rating": 3.7,
+    "reviewCount": 236,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Car",
+      "Taxi",
+      "Motorbike",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-01",
+    "lastUpdated": "2026-05-22T12:00:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT035",
+    "stationId": "ST009",
+    "stationName": "VoltWay Oxford Hub 3",
+    "operator": "VoltWay",
+    "address": "26 Green Lane",
+    "city": "Oxford",
+    "county": "Oxfordshire",
+    "postcode": "OX1 1HS",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.273144,
+        51.779664
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.82,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 15,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Google Pay",
+      "Apple Pay",
+      "Contactless",
+      "RFID"
+    ],
+    "amenities": [
+      "Shopping Centre",
+      "Cafe",
+      "WiFi",
+      "Car Wash",
+      "Restaurant",
+      "CCTV"
+    ],
+    "rating": 4.6,
+    "reviewCount": 113,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Motorbike"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-01-11",
+    "lastUpdated": "2026-05-08T11:48:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT036",
+    "stationId": "ST009",
+    "stationName": "VoltWay Cambridge Hub 3",
+    "operator": "VoltWay",
+    "address": "8 Park Road",
+    "city": "Cambridge",
+    "county": "Cambridgeshire",
+    "postcode": "CB2 1TN",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        0.111077,
+        52.23442
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Rapid",
+    "powerKw": 150,
+    "pricePerKwh": 0.64,
+    "availabilityStatus": "Out of Service",
+    "availableNow": false,
+    "estimatedWaitMinutes": 30,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "RFID",
+      "Apple Pay",
+      "Google Pay",
+      "App"
+    ],
+    "amenities": [
+      "WiFi",
+      "Parking",
+      "Shopping Centre",
+      "CCTV",
+      "Toilets"
+    ],
+    "rating": 4.2,
+    "reviewCount": 125,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-01-04",
+    "lastUpdated": "2026-05-12T15:55:00Z",
+    "isActive": false
+  },
+  {
+    "portId": "PORT037",
+    "stationId": "ST010",
+    "stationName": "EcoCharge UK Reading Hub 1",
+    "operator": "EcoCharge UK",
+    "address": "145 High Street",
+    "city": "Reading",
+    "county": "Berkshire",
+    "postcode": "RG1 1QH",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.004772,
+        51.472471
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Rapid",
+    "powerKw": 100,
+    "pricePerKwh": 0.65,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 10,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Google Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Restaurant",
+      "WiFi",
+      "Car Wash",
+      "Supermarket",
+      "Parking",
+      "Wheelchair Access"
+    ],
+    "rating": 4.1,
+    "reviewCount": 196,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Car",
+      "Motorbike",
+      "Taxi",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-17",
+    "lastUpdated": "2026-05-12T16:46:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT038",
+    "stationId": "ST010",
+    "stationName": "EcoCharge UK Southampton Hub 1",
+    "operator": "EcoCharge UK",
+    "address": "142 High Street",
+    "city": "Southampton",
+    "county": "Hampshire",
+    "postcode": "SO14 7DW",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.427142,
+        50.899533
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Standard",
+    "powerKw": 22,
+    "pricePerKwh": 0.42,
+    "availabilityStatus": "Reserved",
+    "availableNow": false,
+    "estimatedWaitMinutes": 60,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Contactless",
+      "App"
+    ],
+    "amenities": [
+      "Restaurant",
+      "Wheelchair Access",
+      "WiFi",
+      "Supermarket"
+    ],
+    "rating": 3.8,
+    "reviewCount": 101,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Van",
+      "Motorbike",
+      "Taxi",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-27",
+    "lastUpdated": "2026-05-24T15:18:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT039",
+    "stationId": "ST010",
+    "stationName": "EcoCharge UK Leicester Hub 1",
+    "operator": "EcoCharge UK",
+    "address": "112 Station Road",
+    "city": "Leicester",
+    "county": "Leicestershire",
+    "postcode": "LE1 5YP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.13126,
+        52.619986
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.38,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 30,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "RFID",
+      "App",
+      "Apple Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Wheelchair Access",
+      "WiFi",
+      "Shopping Centre",
+      "Cafe"
+    ],
+    "rating": 4.7,
+    "reviewCount": 356,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Van",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-20",
+    "lastUpdated": "2026-05-20T17:04:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT040",
+    "stationId": "ST010",
+    "stationName": "EcoCharge UK Milton Keynes Hub 1",
+    "operator": "EcoCharge UK",
+    "address": "195 Church Road",
+    "city": "Milton Keynes",
+    "county": "Buckinghamshire",
+    "postcode": "MK9 3EP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.779133,
+        52.011767
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.44,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "App",
+      "RFID",
+      "Google Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Parking",
+      "WiFi",
+      "Supermarket"
+    ],
+    "rating": 4.2,
+    "reviewCount": 100,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Car",
+      "Motorbike",
+      "Van"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-04-29",
+    "lastUpdated": "2026-05-17T09:44:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT041",
+    "stationId": "ST011",
+    "stationName": "RapidSpark London Hub 2",
+    "operator": "RapidSpark",
+    "address": "188 King Street",
+    "city": "London",
+    "county": "Greater London",
+    "postcode": "E1 6AN",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.056347,
+        51.539172
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Type 2",
+    "chargerType": "Fast",
+    "powerKw": 50,
+    "pricePerKwh": 0.48,
+    "availabilityStatus": "Reserved",
+    "availableNow": false,
+    "estimatedWaitMinutes": 45,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "RFID",
+      "App"
+    ],
+    "amenities": [
+      "CCTV",
+      "Parking",
+      "Wheelchair Access",
+      "Car Wash",
+      "Supermarket",
+      "WiFi"
+    ],
+    "rating": 3.7,
+    "reviewCount": 244,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-04-15",
+    "lastUpdated": "2026-05-05T15:49:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT042",
+    "stationId": "ST011",
+    "stationName": "RapidSpark Birmingham Hub 2",
+    "operator": "RapidSpark",
+    "address": "130 Park Road",
+    "city": "Birmingham",
+    "county": "West Midlands",
+    "postcode": "B5 4BU",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.90643,
+        52.471563
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.51,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Google Pay",
+      "Contactless",
+      "RFID",
+      "App"
+    ],
+    "amenities": [
+      "Cafe",
+      "Toilets",
+      "CCTV",
+      "Shopping Centre",
+      "Car Wash",
+      "WiFi"
+    ],
+    "rating": 4.3,
+    "reviewCount": 389,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car",
+      "Taxi",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-07",
+    "lastUpdated": "2026-05-13T12:16:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT043",
+    "stationId": "ST011",
+    "stationName": "RapidSpark Manchester Hub 2",
+    "operator": "RapidSpark",
+    "address": "111 Market Street",
+    "city": "Manchester",
+    "county": "Greater Manchester",
+    "postcode": "M1 1AD",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.213803,
+        53.477898
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.44,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "RFID",
+      "App",
+      "Contactless"
+    ],
+    "amenities": [
+      "Toilets",
+      "Shopping Centre",
+      "Parking",
+      "Wheelchair Access",
+      "Cafe",
+      "Car Wash"
+    ],
+    "rating": 4.3,
+    "reviewCount": 369,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-28",
+    "lastUpdated": "2026-05-29T09:02:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT044",
+    "stationId": "ST011",
+    "stationName": "RapidSpark Leeds Hub 2",
+    "operator": "RapidSpark",
+    "address": "144 Mill Lane",
+    "city": "Leeds",
+    "county": "West Yorkshire",
+    "postcode": "LS1 6AL",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.540563,
+        53.799157
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.94,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Google Pay",
+      "RFID",
+      "App"
+    ],
+    "amenities": [
+      "Car Wash",
+      "Parking",
+      "Shopping Centre"
+    ],
+    "rating": 4.3,
+    "reviewCount": 114,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-01-23",
+    "lastUpdated": "2026-05-16T15:31:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT045",
+    "stationId": "ST012",
+    "stationName": "GreenGrid Glasgow Hub 3",
+    "operator": "GreenGrid",
+    "address": "137 High Street",
+    "city": "Glasgow",
+    "county": "Scotland",
+    "postcode": "G1 1XW",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -4.249577,
+        55.894382
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Rapid",
+    "powerKw": 100,
+    "pricePerKwh": 0.74,
+    "availabilityStatus": "Out of Service",
+    "availableNow": false,
+    "estimatedWaitMinutes": 60,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Google Pay",
+      "Apple Pay",
+      "Contactless",
+      "App"
+    ],
+    "amenities": [
+      "Restaurant",
+      "CCTV",
+      "Parking",
+      "Cafe",
+      "Toilets"
+    ],
+    "rating": 3.6,
+    "reviewCount": 242,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Taxi",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-04-08",
+    "lastUpdated": "2026-05-28T11:08:00Z",
+    "isActive": false
+  },
+  {
+    "portId": "PORT046",
+    "stationId": "ST012",
+    "stationName": "GreenGrid Liverpool Hub 3",
+    "operator": "GreenGrid",
+    "address": "151 King Street",
+    "city": "Liverpool",
+    "county": "Merseyside",
+    "postcode": "L1 8JQ",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -3.001029,
+        53.42404
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Type 2",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 250,
+    "pricePerKwh": 0.93,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 45,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "RFID",
+      "App",
+      "Google Pay",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "CCTV",
+      "Wheelchair Access",
+      "Supermarket",
+      "Cafe"
+    ],
+    "rating": 4.6,
+    "reviewCount": 352,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car",
+      "Taxi",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-07",
+    "lastUpdated": "2026-05-19T11:40:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT047",
+    "stationId": "ST012",
+    "stationName": "GreenGrid Bristol Hub 3",
+    "operator": "GreenGrid",
+    "address": "132 Green Lane",
+    "city": "Bristol",
+    "county": "Bristol",
+    "postcode": "BS1 4ST",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.607962,
+        51.42705
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Fast",
+    "powerKw": 50,
+    "pricePerKwh": 0.52,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 30,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Google Pay",
+      "App"
+    ],
+    "amenities": [
+      "Parking",
+      "Toilets",
+      "CCTV",
+      "Supermarket"
+    ],
+    "rating": 3.7,
+    "reviewCount": 402,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-09",
+    "lastUpdated": "2026-05-26T12:31:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT048",
+    "stationId": "ST012",
+    "stationName": "GreenGrid Sheffield Hub 3",
+    "operator": "GreenGrid",
+    "address": "40 Church Road",
+    "city": "Sheffield",
+    "county": "South Yorkshire",
+    "postcode": "S1 2HH",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.460112,
+        53.37812
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.82,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "RFID",
+      "App",
+      "Contactless"
+    ],
+    "amenities": [
+      "Restaurant",
+      "Parking",
+      "Shopping Centre"
+    ],
+    "rating": 4.5,
+    "reviewCount": 166,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-01-09",
+    "lastUpdated": "2026-05-13T10:48:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT049",
+    "stationId": "ST013",
+    "stationName": "ChargeNest Cardiff Hub 1",
+    "operator": "ChargeNest",
+    "address": "89 Church Road",
+    "city": "Cardiff",
+    "county": "Wales",
+    "postcode": "CF10 1EP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -3.159987,
+        51.508972
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Type 2",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.9,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "RFID",
+      "Apple Pay",
+      "App",
+      "Contactless"
+    ],
+    "amenities": [
+      "Cafe",
+      "Shopping Centre",
+      "Restaurant",
+      "WiFi"
+    ],
+    "rating": 4.3,
+    "reviewCount": 147,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Motorbike",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-04-12",
+    "lastUpdated": "2026-05-11T17:28:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT050",
+    "stationId": "ST013",
+    "stationName": "ChargeNest Belfast Hub 1",
+    "operator": "ChargeNest",
+    "address": "49 Park Road",
+    "city": "Belfast",
+    "county": "Northern Ireland",
+    "postcode": "BT1 5GS",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -5.958839,
+        54.600622
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.42,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Apple Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "CCTV",
+      "Supermarket",
+      "Cafe",
+      "Parking"
+    ],
+    "rating": 4.7,
+    "reviewCount": 204,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-02-06",
+    "lastUpdated": "2026-05-16T13:41:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT051",
+    "stationId": "ST013",
+    "stationName": "ChargeNest Newcastle Hub 1",
+    "operator": "ChargeNest",
+    "address": "87 High Street",
+    "city": "Newcastle",
+    "county": "Tyne and Wear",
+    "postcode": "NE1 7RU",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.619628,
+        54.982416
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 250,
+    "pricePerKwh": 0.82,
+    "availabilityStatus": "Out of Service",
+    "availableNow": false,
+    "estimatedWaitMinutes": 10,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Google Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Car Wash",
+      "Supermarket",
+      "Cafe"
+    ],
+    "rating": 4.6,
+    "reviewCount": 272,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Car",
+      "Van",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-05",
+    "lastUpdated": "2026-05-05T11:15:00Z",
+    "isActive": false
+  },
+  {
+    "portId": "PORT052",
+    "stationId": "ST013",
+    "stationName": "ChargeNest Nottingham Hub 1",
+    "operator": "ChargeNest",
+    "address": "112 Queen Street",
+    "city": "Nottingham",
+    "county": "Nottinghamshire",
+    "postcode": "NG1 2BY",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.141786,
+        52.938656
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Rapid",
+    "powerKw": 150,
+    "pricePerKwh": 0.66,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "RFID",
+      "App"
+    ],
+    "amenities": [
+      "CCTV",
+      "Shopping Centre",
+      "Wheelchair Access",
+      "Supermarket",
+      "Parking",
+      "Car Wash"
+    ],
+    "rating": 4.0,
+    "reviewCount": 405,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-03-23",
+    "lastUpdated": "2026-05-25T10:03:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT053",
+    "stationId": "ST014",
+    "stationName": "PlugPoint Coventry Hub 2",
+    "operator": "PlugPoint",
+    "address": "142 Park Road",
+    "city": "Coventry",
+    "county": "West Midlands",
+    "postcode": "CV1 1LL",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.515951,
+        52.423696
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Rapid",
+    "powerKw": 100,
+    "pricePerKwh": 0.76,
+    "availabilityStatus": "Out of Service",
+    "availableNow": false,
+    "estimatedWaitMinutes": 15,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Contactless",
+      "RFID",
+      "App",
+      "Google Pay"
+    ],
+    "amenities": [
+      "Shopping Centre",
+      "CCTV",
+      "Cafe",
+      "Parking",
+      "WiFi"
+    ],
+    "rating": 4.5,
+    "reviewCount": 115,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-10",
+    "lastUpdated": "2026-05-06T11:43:00Z",
+    "isActive": false
+  },
+  {
+    "portId": "PORT054",
+    "stationId": "ST014",
+    "stationName": "PlugPoint Brighton Hub 2",
+    "operator": "PlugPoint",
+    "address": "161 Mill Lane",
+    "city": "Brighton",
+    "county": "East Sussex",
+    "postcode": "BN1 1UG",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.165495,
+        50.849697
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.35,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Apple Pay",
+      "RFID",
+      "App",
+      "Contactless"
+    ],
+    "amenities": [
+      "Shopping Centre",
+      "Parking",
+      "WiFi",
+      "Wheelchair Access",
+      "Cafe",
+      "Supermarket"
+    ],
+    "rating": 4.7,
+    "reviewCount": 250,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Car",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-01-03",
+    "lastUpdated": "2026-05-11T15:00:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT055",
+    "stationId": "ST014",
+    "stationName": "PlugPoint Oxford Hub 2",
+    "operator": "PlugPoint",
+    "address": "1 Station Road",
+    "city": "Oxford",
+    "county": "Oxfordshire",
+    "postcode": "OX1 1HS",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.227934,
+        51.735252
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "Type 2",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.44,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 60,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "Contactless",
+      "RFID"
+    ],
+    "amenities": [
+      "Restaurant",
+      "Toilets",
+      "Cafe",
+      "Shopping Centre"
+    ],
+    "rating": 4.3,
+    "reviewCount": 64,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Car",
+      "Van",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-13",
+    "lastUpdated": "2026-05-23T17:34:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT056",
+    "stationId": "ST014",
+    "stationName": "PlugPoint Cambridge Hub 2",
+    "operator": "PlugPoint",
+    "address": "163 Park Road",
+    "city": "Cambridge",
+    "county": "Cambridgeshire",
+    "postcode": "CB2 1TN",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        0.124337,
+        52.230192
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "Type 2",
+    "chargerType": "Standard",
+    "powerKw": 22,
+    "pricePerKwh": 0.37,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "Google Pay",
+      "RFID",
+      "App"
+    ],
+    "amenities": [
+      "Cafe",
+      "Toilets",
+      "Car Wash",
+      "Shopping Centre",
+      "WiFi"
+    ],
+    "rating": 5.0,
+    "reviewCount": 284,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Van",
+      "Taxi",
+      "Motorbike",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-06",
+    "lastUpdated": "2026-05-02T14:31:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT057",
+    "stationId": "ST015",
+    "stationName": "EV Harbour Reading Hub 3",
+    "operator": "EV Harbour",
+    "address": "132 Mill Lane",
+    "city": "Reading",
+    "county": "Berkshire",
+    "postcode": "RG1 1QH",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.004077,
+        51.451242
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Fast",
+    "powerKw": 50,
+    "pricePerKwh": 0.61,
+    "availabilityStatus": "Reserved",
+    "availableNow": false,
+    "estimatedWaitMinutes": 20,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "App",
+      "RFID"
+    ],
+    "amenities": [
+      "Shopping Centre",
+      "CCTV",
+      "Cafe",
+      "Wheelchair Access",
+      "WiFi",
+      "Car Wash"
+    ],
+    "rating": 4.4,
+    "reviewCount": 424,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Car",
+      "Motorbike",
+      "Van",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-04-15",
+    "lastUpdated": "2026-05-29T09:56:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT058",
+    "stationId": "ST015",
+    "stationName": "EV Harbour Southampton Hub 3",
+    "operator": "EV Harbour",
+    "address": "39 Green Lane",
+    "city": "Southampton",
+    "county": "Hampshire",
+    "postcode": "SO14 7DW",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.400057,
+        50.887465
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Fast",
+    "powerKw": 50,
+    "pricePerKwh": 0.55,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 60,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Apple Pay",
+      "App"
+    ],
+    "amenities": [
+      "Car Wash",
+      "Toilets",
+      "Supermarket",
+      "Parking",
+      "Wheelchair Access",
+      "Shopping Centre"
+    ],
+    "rating": 4.4,
+    "reviewCount": 372,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Car",
+      "Van",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-04-18",
+    "lastUpdated": "2026-05-07T14:11:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT059",
+    "stationId": "ST015",
+    "stationName": "EV Harbour Leicester Hub 3",
+    "operator": "EV Harbour",
+    "address": "5 Queen Street",
+    "city": "Leicester",
+    "county": "Leicestershire",
+    "postcode": "LE1 5YP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.11556,
+        52.609012
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "Type 2",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.34,
+    "availabilityStatus": "Reserved",
+    "availableNow": false,
+    "estimatedWaitMinutes": 30,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "RFID",
+      "Google Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Parking",
+      "Shopping Centre",
+      "Supermarket",
+      "CCTV",
+      "Restaurant",
+      "Toilets"
+    ],
+    "rating": 4.4,
+    "reviewCount": 242,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Car",
+      "Taxi",
+      "Van",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-04",
+    "lastUpdated": "2026-05-05T11:12:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT060",
+    "stationId": "ST015",
+    "stationName": "EV Harbour Milton Keynes Hub 3",
+    "operator": "EV Harbour",
+    "address": "104 King Street",
+    "city": "Milton Keynes",
+    "county": "Buckinghamshire",
+    "postcode": "MK9 3EP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.77622,
+        52.008752
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "Type 2",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.56,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "App",
+      "RFID"
+    ],
+    "amenities": [
+      "Parking",
+      "WiFi",
+      "Wheelchair Access",
+      "Shopping Centre",
+      "Car Wash"
+    ],
+    "rating": 4.9,
+    "reviewCount": 240,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Car",
+      "Van"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-05-11",
+    "lastUpdated": "2026-05-15T10:43:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT061",
+    "stationId": "ST016",
+    "stationName": "UrbanCharge London Hub 1",
+    "operator": "UrbanCharge",
+    "address": "13 Queen Street",
+    "city": "London",
+    "county": "Greater London",
+    "postcode": "E1 6AN",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.077514,
+        51.547701
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Type 2",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.82,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 10,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Google Pay",
+      "App"
+    ],
+    "amenities": [
+      "Parking",
+      "Car Wash",
+      "Cafe",
+      "Restaurant",
+      "Toilets",
+      "CCTV"
+    ],
+    "rating": 3.8,
+    "reviewCount": 280,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Car",
+      "Van"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-05-18",
+    "lastUpdated": "2026-05-15T14:46:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT062",
+    "stationId": "ST016",
+    "stationName": "UrbanCharge Birmingham Hub 1",
+    "operator": "UrbanCharge",
+    "address": "105 Church Road",
+    "city": "Birmingham",
+    "county": "West Midlands",
+    "postcode": "B5 4BU",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.913328,
+        52.488774
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Rapid",
+    "powerKw": 100,
+    "pricePerKwh": 0.69,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 45,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Contactless",
+      "Google Pay"
+    ],
+    "amenities": [
+      "Wheelchair Access",
+      "WiFi",
+      "Car Wash",
+      "Supermarket"
+    ],
+    "rating": 4.4,
+    "reviewCount": 16,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Van",
+      "Motorbike",
+      "Car"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-03-17",
+    "lastUpdated": "2026-05-20T12:36:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT063",
+    "stationId": "ST016",
+    "stationName": "UrbanCharge Manchester Hub 1",
+    "operator": "UrbanCharge",
+    "address": "92 Mill Lane",
+    "city": "Manchester",
+    "county": "Greater Manchester",
+    "postcode": "M1 1AD",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.260085,
+        53.446738
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.37,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Google Pay",
+      "Contactless",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "CCTV",
+      "Parking",
+      "Supermarket",
+      "WiFi"
+    ],
+    "rating": 4.4,
+    "reviewCount": 170,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Van",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-01-31",
+    "lastUpdated": "2026-05-15T17:06:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT064",
+    "stationId": "ST016",
+    "stationName": "UrbanCharge Leeds Hub 1",
+    "operator": "UrbanCharge",
+    "address": "125 Park Road",
+    "city": "Leeds",
+    "county": "West Yorkshire",
+    "postcode": "LS1 6AL",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.520964,
+        53.771081
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "Type 2",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.44,
+    "availabilityStatus": "Reserved",
+    "availableNow": false,
+    "estimatedWaitMinutes": 30,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "Google Pay",
+      "Contactless",
+      "App"
+    ],
+    "amenities": [
+      "Shopping Centre",
+      "Car Wash",
+      "Parking",
+      "Supermarket",
+      "Toilets"
+    ],
+    "rating": 4.9,
+    "reviewCount": 187,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-31",
+    "lastUpdated": "2026-05-25T13:43:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT065",
+    "stationId": "ST017",
+    "stationName": "VoltWay Glasgow Hub 2",
+    "operator": "VoltWay",
+    "address": "67 Church Road",
+    "city": "Glasgow",
+    "county": "Scotland",
+    "postcode": "G1 1XW",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -4.24391,
+        55.86701
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 250,
+    "pricePerKwh": 0.93,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "RFID",
+      "Google Pay"
+    ],
+    "amenities": [
+      "WiFi",
+      "Car Wash",
+      "Restaurant",
+      "Toilets",
+      "Shopping Centre",
+      "Parking"
+    ],
+    "rating": 4.8,
+    "reviewCount": 262,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Car",
+      "Van"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-03-15",
+    "lastUpdated": "2026-05-28T14:40:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT066",
+    "stationId": "ST017",
+    "stationName": "VoltWay Liverpool Hub 2",
+    "operator": "VoltWay",
+    "address": "171 Church Road",
+    "city": "Liverpool",
+    "county": "Merseyside",
+    "postcode": "L1 8JQ",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.972079,
+        53.417969
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Fast",
+    "powerKw": 50,
+    "pricePerKwh": 0.61,
+    "availabilityStatus": "Reserved",
+    "availableNow": false,
+    "estimatedWaitMinutes": 60,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Contactless",
+      "Apple Pay",
+      "App"
+    ],
+    "amenities": [
+      "Toilets",
+      "Wheelchair Access",
+      "Supermarket",
+      "Parking",
+      "Car Wash",
+      "Cafe"
+    ],
+    "rating": 4.7,
+    "reviewCount": 22,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Taxi",
+      "Car",
+      "Van"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-01-08",
+    "lastUpdated": "2026-05-06T16:11:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT067",
+    "stationId": "ST017",
+    "stationName": "VoltWay Bristol Hub 2",
+    "operator": "VoltWay",
+    "address": "149 Church Road",
+    "city": "Bristol",
+    "county": "Bristol",
+    "postcode": "BS1 4ST",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.56114,
+        51.434547
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Rapid",
+    "powerKw": 150,
+    "pricePerKwh": 0.76,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Google Pay",
+      "App"
+    ],
+    "amenities": [
+      "Wheelchair Access",
+      "Shopping Centre",
+      "Parking",
+      "CCTV",
+      "Cafe"
+    ],
+    "rating": 4.9,
+    "reviewCount": 255,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Car",
+      "Van"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-02-07",
+    "lastUpdated": "2026-05-24T17:22:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT068",
+    "stationId": "ST017",
+    "stationName": "VoltWay Sheffield Hub 2",
+    "operator": "VoltWay",
+    "address": "43 Church Road",
+    "city": "Sheffield",
+    "county": "South Yorkshire",
+    "postcode": "S1 2HH",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.487709,
+        53.385446
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.5,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Contactless",
+      "RFID",
+      "Google Pay",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Wheelchair Access",
+      "Toilets",
+      "Shopping Centre",
+      "WiFi",
+      "Car Wash"
+    ],
+    "rating": 3.7,
+    "reviewCount": 401,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Van",
+      "Motorbike"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-03-05",
+    "lastUpdated": "2026-05-02T13:05:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT069",
+    "stationId": "ST018",
+    "stationName": "EcoCharge UK Cardiff Hub 3",
+    "operator": "EcoCharge UK",
+    "address": "40 High Street",
+    "city": "Cardiff",
+    "county": "Wales",
+    "postcode": "CF10 1EP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -3.160059,
+        51.498124
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Type 2",
+    "chargerType": "Rapid",
+    "powerKw": 100,
+    "pricePerKwh": 0.68,
+    "availabilityStatus": "Reserved",
+    "availableNow": false,
+    "estimatedWaitMinutes": 20,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Contactless",
+      "Google Pay",
+      "App"
+    ],
+    "amenities": [
+      "Car Wash",
+      "CCTV",
+      "Supermarket"
+    ],
+    "rating": 4.8,
+    "reviewCount": 258,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-02-17",
+    "lastUpdated": "2026-05-26T14:33:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT070",
+    "stationId": "ST018",
+    "stationName": "EcoCharge UK Belfast Hub 3",
+    "operator": "EcoCharge UK",
+    "address": "10 King Street",
+    "city": "Belfast",
+    "county": "Northern Ireland",
+    "postcode": "BT1 5GS",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -5.952064,
+        54.584327
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.43,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 30,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "App",
+      "Apple Pay",
+      "Google Pay",
+      "RFID"
+    ],
+    "amenities": [
+      "CCTV",
+      "WiFi",
+      "Shopping Centre"
+    ],
+    "rating": 3.9,
+    "reviewCount": 91,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-04-30",
+    "lastUpdated": "2026-05-01T16:52:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT071",
+    "stationId": "ST018",
+    "stationName": "EcoCharge UK Newcastle Hub 3",
+    "operator": "EcoCharge UK",
+    "address": "175 Park Road",
+    "city": "Newcastle",
+    "county": "Tyne and Wear",
+    "postcode": "NE1 7RU",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.639454,
+        54.99751
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Rapid",
+    "powerKw": 150,
+    "pricePerKwh": 0.71,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "RFID",
+      "Google Pay",
+      "App"
+    ],
+    "amenities": [
+      "CCTV",
+      "Supermarket",
+      "Wheelchair Access",
+      "Parking",
+      "WiFi",
+      "Shopping Centre"
+    ],
+    "rating": 4.3,
+    "reviewCount": 254,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Car",
+      "Motorbike",
+      "Van",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-02",
+    "lastUpdated": "2026-05-21T17:41:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT072",
+    "stationId": "ST018",
+    "stationName": "EcoCharge UK Nottingham Hub 3",
+    "operator": "EcoCharge UK",
+    "address": "194 King Street",
+    "city": "Nottingham",
+    "county": "Nottinghamshire",
+    "postcode": "NG1 2BY",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.138191,
+        52.961427
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 250,
+    "pricePerKwh": 0.9,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 45,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Contactless",
+      "App",
+      "RFID"
+    ],
+    "amenities": [
+      "Supermarket",
+      "Car Wash",
+      "WiFi",
+      "Parking",
+      "Cafe",
+      "Restaurant"
+    ],
+    "rating": 4.5,
+    "reviewCount": 294,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Taxi",
+      "Car",
+      "Van"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-05-11",
+    "lastUpdated": "2026-05-27T10:39:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT073",
+    "stationId": "ST019",
+    "stationName": "RapidSpark Coventry Hub 1",
+    "operator": "RapidSpark",
+    "address": "55 King Street",
+    "city": "Coventry",
+    "county": "West Midlands",
+    "postcode": "CV1 1LL",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.487124,
+        52.39287
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Type 2",
+    "chargerType": "Standard",
+    "powerKw": 22,
+    "pricePerKwh": 0.33,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 45,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "RFID",
+      "Contactless",
+      "Apple Pay",
+      "App"
+    ],
+    "amenities": [
+      "WiFi",
+      "Shopping Centre",
+      "Parking",
+      "Toilets",
+      "Car Wash"
+    ],
+    "rating": 5.0,
+    "reviewCount": 353,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Car",
+      "Taxi",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-02",
+    "lastUpdated": "2026-05-26T12:44:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT074",
+    "stationId": "ST019",
+    "stationName": "RapidSpark Brighton Hub 1",
+    "operator": "RapidSpark",
+    "address": "143 Victoria Road",
+    "city": "Brighton",
+    "county": "East Sussex",
+    "postcode": "BN1 1UG",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.135631,
+        50.834812
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.89,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "RFID",
+      "Apple Pay",
+      "App",
+      "Google Pay"
+    ],
+    "amenities": [
+      "CCTV",
+      "Car Wash",
+      "WiFi",
+      "Wheelchair Access",
+      "Cafe"
+    ],
+    "rating": 3.7,
+    "reviewCount": 57,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car",
+      "Motorbike"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-04-24",
+    "lastUpdated": "2026-05-16T17:31:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT075",
+    "stationId": "ST019",
+    "stationName": "RapidSpark Oxford Hub 1",
+    "operator": "RapidSpark",
+    "address": "7 Church Road",
+    "city": "Oxford",
+    "county": "Oxfordshire",
+    "postcode": "OX1 1HS",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.245097,
+        51.757459
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Rapid",
+    "powerKw": 100,
+    "pricePerKwh": 0.67,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 45,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "App",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Toilets",
+      "Restaurant",
+      "Car Wash",
+      "Shopping Centre",
+      "Cafe"
+    ],
+    "rating": 4.0,
+    "reviewCount": 92,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Car",
+      "Taxi",
+      "Van"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-05-14",
+    "lastUpdated": "2026-05-23T10:21:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT076",
+    "stationId": "ST019",
+    "stationName": "RapidSpark Cambridge Hub 1",
+    "operator": "RapidSpark",
+    "address": "66 Victoria Road",
+    "city": "Cambridge",
+    "county": "Cambridgeshire",
+    "postcode": "CB2 1TN",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        0.091122,
+        52.215728
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Standard",
+    "powerKw": 22,
+    "pricePerKwh": 0.34,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 10,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "App",
+      "Google Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "CCTV",
+      "Car Wash",
+      "Restaurant",
+      "Toilets"
+    ],
+    "rating": 3.8,
+    "reviewCount": 171,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-04-21",
+    "lastUpdated": "2026-05-27T14:19:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT077",
+    "stationId": "ST020",
+    "stationName": "GreenGrid Reading Hub 2",
+    "operator": "GreenGrid",
+    "address": "152 Green Lane",
+    "city": "Reading",
+    "county": "Berkshire",
+    "postcode": "RG1 1QH",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.94498,
+        51.47883
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Type 2",
+    "chargerType": "Rapid",
+    "powerKw": 150,
+    "pricePerKwh": 0.78,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Apple Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Wheelchair Access",
+      "Toilets",
+      "Parking",
+      "CCTV",
+      "Car Wash",
+      "WiFi"
+    ],
+    "rating": 4.4,
+    "reviewCount": 124,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-11",
+    "lastUpdated": "2026-05-07T11:31:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT078",
+    "stationId": "ST020",
+    "stationName": "GreenGrid Southampton Hub 2",
+    "operator": "GreenGrid",
+    "address": "162 Park Road",
+    "city": "Southampton",
+    "county": "Hampshire",
+    "postcode": "SO14 7DW",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.43877,
+        50.884481
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Type 2",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.83,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 60,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "RFID"
+    ],
+    "amenities": [
+      "Cafe",
+      "Shopping Centre",
+      "Parking",
+      "Supermarket"
+    ],
+    "rating": 4.5,
+    "reviewCount": 401,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Car"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-03-15",
+    "lastUpdated": "2026-05-17T14:12:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT079",
+    "stationId": "ST020",
+    "stationName": "GreenGrid Leicester Hub 2",
+    "operator": "GreenGrid",
+    "address": "49 Victoria Road",
+    "city": "Leicester",
+    "county": "Leicestershire",
+    "postcode": "LE1 5YP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.144501,
+        52.60691
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.34,
+    "availabilityStatus": "Reserved",
+    "availableNow": false,
+    "estimatedWaitMinutes": 45,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Google Pay",
+      "Contactless",
+      "RFID"
+    ],
+    "amenities": [
+      "CCTV",
+      "Restaurant",
+      "WiFi",
+      "Car Wash"
+    ],
+    "rating": 4.6,
+    "reviewCount": 228,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Car",
+      "Taxi",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-23",
+    "lastUpdated": "2026-05-28T09:57:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT080",
+    "stationId": "ST020",
+    "stationName": "GreenGrid Milton Keynes Hub 2",
+    "operator": "GreenGrid",
+    "address": "133 King Street",
+    "city": "Milton Keynes",
+    "county": "Buckinghamshire",
+    "postcode": "MK9 3EP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.754181,
+        52.01054
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "Type 2",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.53,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "App",
+      "RFID",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Car Wash",
+      "Parking",
+      "Restaurant",
+      "Shopping Centre",
+      "Supermarket"
+    ],
+    "rating": 4.8,
+    "reviewCount": 82,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-01-16",
+    "lastUpdated": "2026-05-14T14:47:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT081",
+    "stationId": "ST021",
+    "stationName": "ChargeNest London Hub 3",
+    "operator": "ChargeNest",
+    "address": "177 Victoria Road",
+    "city": "London",
+    "county": "Greater London",
+    "postcode": "E1 6AN",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.085573,
+        51.506593
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Type 2",
+    "chargerType": "Rapid",
+    "powerKw": 100,
+    "pricePerKwh": 0.73,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "App",
+      "Apple Pay",
+      "Contactless",
+      "Google Pay"
+    ],
+    "amenities": [
+      "Supermarket",
+      "WiFi",
+      "CCTV",
+      "Car Wash"
+    ],
+    "rating": 4.2,
+    "reviewCount": 28,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Motorbike",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-04-26",
+    "lastUpdated": "2026-05-03T15:05:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT082",
+    "stationId": "ST021",
+    "stationName": "ChargeNest Birmingham Hub 3",
+    "operator": "ChargeNest",
+    "address": "43 Queen Street",
+    "city": "Birmingham",
+    "county": "West Midlands",
+    "postcode": "B5 4BU",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.884431,
+        52.46362
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 22,
+    "pricePerKwh": 0.37,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "App",
+      "RFID",
+      "Contactless"
+    ],
+    "amenities": [
+      "Wheelchair Access",
+      "Supermarket",
+      "Restaurant",
+      "Shopping Centre",
+      "Parking"
+    ],
+    "rating": 4.1,
+    "reviewCount": 328,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Car",
+      "Taxi",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-02",
+    "lastUpdated": "2026-05-07T10:06:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT083",
+    "stationId": "ST021",
+    "stationName": "ChargeNest Manchester Hub 3",
+    "operator": "ChargeNest",
+    "address": "167 Church Road",
+    "city": "Manchester",
+    "county": "Greater Manchester",
+    "postcode": "M1 1AD",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.265133,
+        53.503741
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.45,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "App",
+      "Google Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Shopping Centre",
+      "CCTV",
+      "Car Wash",
+      "Supermarket"
+    ],
+    "rating": 4.3,
+    "reviewCount": 350,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Car",
+      "Van",
+      "Motorbike",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-01-27",
+    "lastUpdated": "2026-05-11T13:10:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT084",
+    "stationId": "ST021",
+    "stationName": "ChargeNest Leeds Hub 3",
+    "operator": "ChargeNest",
+    "address": "23 Park Road",
+    "city": "Leeds",
+    "county": "West Yorkshire",
+    "postcode": "LS1 6AL",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.519375,
+        53.770171
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.56,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "RFID",
+      "App",
+      "Google Pay"
+    ],
+    "amenities": [
+      "Wheelchair Access",
+      "Toilets",
+      "Cafe",
+      "Supermarket",
+      "Shopping Centre"
+    ],
+    "rating": 4.0,
+    "reviewCount": 232,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-09",
+    "lastUpdated": "2026-05-09T08:21:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT085",
+    "stationId": "ST022",
+    "stationName": "PlugPoint Glasgow Hub 1",
+    "operator": "PlugPoint",
+    "address": "67 Church Road",
+    "city": "Glasgow",
+    "county": "Scotland",
+    "postcode": "G1 1XW",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -4.256344,
+        55.856614
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.56,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Contactless",
+      "RFID",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Car Wash",
+      "Toilets",
+      "Supermarket"
+    ],
+    "rating": 4.9,
+    "reviewCount": 286,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-02-25",
+    "lastUpdated": "2026-05-10T16:39:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT086",
+    "stationId": "ST022",
+    "stationName": "PlugPoint Liverpool Hub 1",
+    "operator": "PlugPoint",
+    "address": "167 Victoria Road",
+    "city": "Liverpool",
+    "county": "Merseyside",
+    "postcode": "L1 8JQ",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.972003,
+        53.392772
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Fast",
+    "powerKw": 50,
+    "pricePerKwh": 0.62,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "Google Pay",
+      "Apple Pay",
+      "App",
+      "Contactless"
+    ],
+    "amenities": [
+      "Shopping Centre",
+      "Restaurant",
+      "Toilets",
+      "Car Wash",
+      "Cafe"
+    ],
+    "rating": 4.8,
+    "reviewCount": 149,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Car",
+      "Motorbike",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-06",
+    "lastUpdated": "2026-05-27T11:42:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT087",
+    "stationId": "ST022",
+    "stationName": "PlugPoint Bristol Hub 1",
+    "operator": "PlugPoint",
+    "address": "9 Station Road",
+    "city": "Bristol",
+    "county": "Bristol",
+    "postcode": "BS1 4ST",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -2.601103,
+        51.431895
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.88,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "Google Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Wheelchair Access",
+      "CCTV",
+      "Parking"
+    ],
+    "rating": 4.3,
+    "reviewCount": 201,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-13",
+    "lastUpdated": "2026-05-06T11:35:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT088",
+    "stationId": "ST022",
+    "stationName": "PlugPoint Sheffield Hub 1",
+    "operator": "PlugPoint",
+    "address": "53 Park Road",
+    "city": "Sheffield",
+    "county": "South Yorkshire",
+    "postcode": "S1 2HH",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.443839,
+        53.402475
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 250,
+    "pricePerKwh": 0.82,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 10,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Contactless",
+      "Google Pay",
+      "RFID"
+    ],
+    "amenities": [
+      "Cafe",
+      "Car Wash",
+      "Supermarket",
+      "WiFi",
+      "Shopping Centre"
+    ],
+    "rating": 4.2,
+    "reviewCount": 160,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Car",
+      "Taxi",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-05-10",
+    "lastUpdated": "2026-05-09T16:34:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT089",
+    "stationId": "ST023",
+    "stationName": "EV Harbour Cardiff Hub 2",
+    "operator": "EV Harbour",
+    "address": "14 Queen Street",
+    "city": "Cardiff",
+    "county": "Wales",
+    "postcode": "CF10 1EP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -3.206466,
+        51.500557
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.36,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Google Pay",
+      "Apple Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "CCTV",
+      "Shopping Centre",
+      "Wheelchair Access",
+      "Restaurant",
+      "Supermarket",
+      "WiFi"
+    ],
+    "rating": 4.3,
+    "reviewCount": 272,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-01-19",
+    "lastUpdated": "2026-05-29T17:38:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT090",
+    "stationId": "ST023",
+    "stationName": "EV Harbour Belfast Hub 2",
+    "operator": "EV Harbour",
+    "address": "22 Park Road",
+    "city": "Belfast",
+    "county": "Northern Ireland",
+    "postcode": "BT1 5GS",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -5.925286,
+        54.577983
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 250,
+    "pricePerKwh": 0.82,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 60,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Contactless",
+      "App",
+      "Google Pay",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Supermarket",
+      "Toilets",
+      "CCTV",
+      "Car Wash"
+    ],
+    "rating": 4.8,
+    "reviewCount": 411,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Car",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-24",
+    "lastUpdated": "2026-05-15T10:53:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT091",
+    "stationId": "ST023",
+    "stationName": "EV Harbour Newcastle Hub 2",
+    "operator": "EV Harbour",
+    "address": "163 Queen Street",
+    "city": "Newcastle",
+    "county": "Tyne and Wear",
+    "postcode": "NE1 7RU",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.650175,
+        54.996622
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 11,
+    "pricePerKwh": 0.37,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "App",
+      "Google Pay",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "WiFi",
+      "CCTV",
+      "Cafe",
+      "Parking",
+      "Restaurant",
+      "Car Wash"
+    ],
+    "rating": 4.7,
+    "reviewCount": 131,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Car",
+      "Van"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-04-25",
+    "lastUpdated": "2026-05-24T13:52:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT092",
+    "stationId": "ST023",
+    "stationName": "EV Harbour Nottingham Hub 2",
+    "operator": "EV Harbour",
+    "address": "151 Victoria Road",
+    "city": "Nottingham",
+    "county": "Nottinghamshire",
+    "postcode": "NG1 2BY",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.147768,
+        52.93825
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.44,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Apple Pay",
+      "App"
+    ],
+    "amenities": [
+      "Restaurant",
+      "Wheelchair Access",
+      "WiFi",
+      "Shopping Centre",
+      "Parking",
+      "Toilets"
+    ],
+    "rating": 4.3,
+    "reviewCount": 205,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Van",
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-03-06",
+    "lastUpdated": "2026-05-06T16:20:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT093",
+    "stationId": "ST024",
+    "stationName": "UrbanCharge Coventry Hub 3",
+    "operator": "UrbanCharge",
+    "address": "21 King Street",
+    "city": "Coventry",
+    "county": "West Midlands",
+    "postcode": "CV1 1LL",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.536401,
+        52.394482
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Type 2",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.86,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Contactless",
+      "Google Pay",
+      "App",
+      "RFID"
+    ],
+    "amenities": [
+      "Toilets",
+      "Restaurant",
+      "Wheelchair Access",
+      "Shopping Centre",
+      "Parking"
+    ],
+    "rating": 3.8,
+    "reviewCount": 10,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Motorbike",
+      "Taxi",
+      "Van"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-02-17",
+    "lastUpdated": "2026-05-09T10:01:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT094",
+    "stationId": "ST024",
+    "stationName": "UrbanCharge Brighton Hub 3",
+    "operator": "UrbanCharge",
+    "address": "61 High Street",
+    "city": "Brighton",
+    "county": "East Sussex",
+    "postcode": "BN1 1UG",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.119499,
+        50.794336
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 250,
+    "pricePerKwh": 0.88,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "Google Pay",
+      "App",
+      "RFID"
+    ],
+    "amenities": [
+      "WiFi",
+      "Cafe",
+      "Car Wash",
+      "Shopping Centre",
+      "Wheelchair Access",
+      "Parking"
+    ],
+    "rating": 4.1,
+    "reviewCount": 53,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Motorbike"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-02-11",
+    "lastUpdated": "2026-05-28T14:06:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT095",
+    "stationId": "ST024",
+    "stationName": "UrbanCharge Oxford Hub 3",
+    "operator": "UrbanCharge",
+    "address": "103 King Street",
+    "city": "Oxford",
+    "county": "Oxfordshire",
+    "postcode": "OX1 1HS",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.225978,
+        51.754916
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Rapid",
+    "powerKw": 100,
+    "pricePerKwh": 0.77,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "06:00-22:00",
+    "paymentMethods": [
+      "Google Pay",
+      "App",
+      "Apple Pay",
+      "Contactless"
+    ],
+    "amenities": [
+      "Parking",
+      "Wheelchair Access",
+      "Toilets",
+      "Shopping Centre",
+      "Restaurant"
+    ],
+    "rating": 4.3,
+    "reviewCount": 275,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Van",
+      "Motorbike",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-01-27",
+    "lastUpdated": "2026-05-12T13:20:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT096",
+    "stationId": "ST024",
+    "stationName": "UrbanCharge Cambridge Hub 3",
+    "operator": "UrbanCharge",
+    "address": "97 Green Lane",
+    "city": "Cambridge",
+    "county": "Cambridgeshire",
+    "postcode": "CB2 1TN",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        0.091681,
+        52.191411
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.4,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "App",
+      "Google Pay",
+      "RFID"
+    ],
+    "amenities": [
+      "Restaurant",
+      "Cafe",
+      "CCTV",
+      "Parking",
+      "Shopping Centre"
+    ],
+    "rating": 4.9,
+    "reviewCount": 192,
+    "maxStayMinutes": 90,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Motorbike",
+      "Van",
+      "Car"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-04-10",
+    "lastUpdated": "2026-05-24T12:56:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT097",
+    "stationId": "ST025",
+    "stationName": "VoltWay Reading Hub 1",
+    "operator": "VoltWay",
+    "address": "62 Station Road",
+    "city": "Reading",
+    "county": "Berkshire",
+    "postcode": "RG1 1QH",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.998241,
+        51.453534
+      ]
+    },
+    "portNumber": 1,
+    "connectorType": "Tesla Compatible",
+    "chargerType": "Ultra Rapid",
+    "powerKw": 175,
+    "pricePerKwh": 0.85,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "App",
+      "RFID"
+    ],
+    "amenities": [
+      "Car Wash",
+      "Supermarket",
+      "Toilets"
+    ],
+    "rating": 4.4,
+    "reviewCount": 119,
+    "maxStayMinutes": 120,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Van",
+      "Motorbike"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-02-21",
+    "lastUpdated": "2026-05-06T14:33:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT098",
+    "stationId": "ST025",
+    "stationName": "VoltWay Southampton Hub 1",
+    "operator": "VoltWay",
+    "address": "67 King Street",
+    "city": "Southampton",
+    "county": "Hampshire",
+    "postcode": "SO14 7DW",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.388088,
+        50.923875
+      ]
+    },
+    "portNumber": 2,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Fast",
+    "powerKw": 75,
+    "pricePerKwh": 0.61,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 30,
+    "openTime": "08:00-20:00",
+    "paymentMethods": [
+      "App",
+      "Contactless"
+    ],
+    "amenities": [
+      "Car Wash",
+      "Wheelchair Access",
+      "Shopping Centre",
+      "Cafe",
+      "Parking",
+      "Supermarket"
+    ],
+    "rating": 4.7,
+    "reviewCount": 412,
+    "maxStayMinutes": 45,
+    "supportedVehicleTypes": [
+      "Van",
+      "Motorbike",
+      "Taxi"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-04-29",
+    "lastUpdated": "2026-05-09T12:41:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT099",
+    "stationId": "ST025",
+    "stationName": "VoltWay Leicester Hub 1",
+    "operator": "VoltWay",
+    "address": "55 Queen Street",
+    "city": "Leicester",
+    "county": "Leicestershire",
+    "postcode": "LE1 5YP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -1.147222,
+        52.615388
+      ]
+    },
+    "portNumber": 3,
+    "connectorType": "CHAdeMO",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.38,
+    "availabilityStatus": "In Use",
+    "availableNow": false,
+    "estimatedWaitMinutes": 45,
+    "openTime": "24/7",
+    "paymentMethods": [
+      "App",
+      "RFID",
+      "Contactless",
+      "Apple Pay"
+    ],
+    "amenities": [
+      "Wheelchair Access",
+      "Parking",
+      "Toilets"
+    ],
+    "rating": 4.8,
+    "reviewCount": 362,
+    "maxStayMinutes": 60,
+    "supportedVehicleTypes": [
+      "Van",
+      "Car",
+      "Taxi"
+    ],
+    "bookingRequired": true,
+    "lastServicedDate": "2026-03-25",
+    "lastUpdated": "2026-05-14T09:33:00Z",
+    "isActive": true
+  },
+  {
+    "portId": "PORT100",
+    "stationId": "ST025",
+    "stationName": "VoltWay Milton Keynes Hub 1",
+    "operator": "VoltWay",
+    "address": "29 Victoria Road",
+    "city": "Milton Keynes",
+    "county": "Buckinghamshire",
+    "postcode": "MK9 3EP",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.780623,
+        52.031811
+      ]
+    },
+    "portNumber": 4,
+    "connectorType": "CCS Type 2",
+    "chargerType": "Standard",
+    "powerKw": 7,
+    "pricePerKwh": 0.42,
+    "availabilityStatus": "Available",
+    "availableNow": true,
+    "estimatedWaitMinutes": 0,
+    "openTime": "07:00-23:00",
+    "paymentMethods": [
+      "Google Pay",
+      "RFID",
+      "App"
+    ],
+    "amenities": [
+      "Wheelchair Access",
+      "Car Wash",
+      "CCTV"
+    ],
+    "rating": 3.8,
+    "reviewCount": 352,
+    "maxStayMinutes": 180,
+    "supportedVehicleTypes": [
+      "Taxi",
+      "Van",
+      "Motorbike"
+    ],
+    "bookingRequired": false,
+    "lastServicedDate": "2026-03-20",
+    "lastUpdated": "2026-05-21T17:54:00Z",
+    "isActive": true
+  }
+]

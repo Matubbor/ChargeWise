@@ -1,0 +1,30 @@
+<section class="auth-page">
+  <div class="auth-visual">
+    <div><span class="eyebrow">Join the network</span><h1>A smarter way to charge starts here.</h1><p>Create your personal ChargeWise account and make every electric journey feel considered.</p></div>
+    <div class="auth-note">REAL-TIME PORTS · SECURE BOOKINGS · TOTAL CLARITY</div>
+  </div>
+  <div class="auth-form-side">
+    <form class="auth-form" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+      <span class="eyebrow">Create your profile</span><h2>Get started</h2><p class="intro">A few details, then the charging network is yours.</p>
+      @if (message()) { <div class="form-message" [class]="messageType()" role="status">{{ message() }}</div> }
+      @if (!registeredEmail()) {
+        <div class="field"><label for="name">Full name</label><input id="name" formControlName="name" autocomplete="name" placeholder="Your full name">
+          @if (form.controls.name.touched && form.controls.name.invalid) { <p class="field-error">Enter at least 2 characters.</p> }
+        </div>
+        <div class="field"><label for="email">Email address</label><input id="email" type="email" formControlName="email" autocomplete="email" placeholder="you@example.com">
+          @if (form.controls.email.touched && form.controls.email.invalid) { <p class="field-error">Enter a valid email address.</p> }
+        </div>
+        <div class="field"><label for="password">Password</label><input id="password" type="password" formControlName="password" autocomplete="new-password" placeholder="At least 6 characters"></div>
+        <div class="field"><label for="confirmPassword">Confirm password</label><input id="confirmPassword" type="password" formControlName="confirmPassword" autocomplete="new-password" placeholder="Repeat your password">
+          @if (form.touched && form.hasError('passwordMismatch')) { <p class="field-error">Passwords do not match.</p> }
+        </div>
+        <p class="password-hint">Use a unique password with at least 6 characters.</p>
+        <button class="btn btn-primary" type="submit" [disabled]="submitting()">{{ submitting() ? 'Creating account…' : 'Create account' }}</button>
+      } @else {
+        <a class="btn btn-primary" routerLink="/login">Go to login</a>
+        <a class="btn btn-secondary" routerLink="/resend-verification" [queryParams]="{ email: registeredEmail() }">Resend verification</a>
+      }
+      <div class="auth-links"><span>Already registered? <a routerLink="/login">Sign in</a></span></div>
+    </form>
+  </div>
+</section>
