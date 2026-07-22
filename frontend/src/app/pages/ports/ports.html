@@ -1,0 +1,33 @@
+<section class="page">
+  <div class="container">
+    <div class="page-header">
+      <div><span class="eyebrow">Live ChargeWise network</span><h1>Find your next <span class="gold-text">charge.</span></h1><p>Search live ports, compare performance and reserve the right session for your journey.</p></div>
+      @if (stats(); as live) { <div class="live-pill"><span></span>{{ live.availablePorts }} available now</div> }
+    </div>
+
+    <form class="filter-panel" [formGroup]="form" (ngSubmit)="applyFilters()">
+      <div class="search-field"><label class="sr-only" for="port-search">Search stations</label><span aria-hidden="true">⌕</span><input id="port-search" formControlName="search" placeholder="Station, city, postcode or operator"></div>
+      <div class="filter-grid">
+        <div class="field"><label for="city">City</label><select id="city" formControlName="city"><option value="">All cities</option>@for (city of stats()?.cities || []; track city) { <option [value]="city">{{ city }}</option> }</select></div>
+        <div class="field"><label for="connector">Connector</label><select id="connector" formControlName="connectorType"><option value="">All connectors</option><option>CCS</option><option>CHAdeMO</option><option>Type 2</option></select></div>
+        <div class="field"><label for="availability">Availability</label><select id="availability" formControlName="availabilityStatus"><option value="">Any status</option><option>Available</option><option>Reserved</option><option>In Use</option><option>Out of Service</option></select></div>
+        <div class="field"><label for="power">Minimum power</label><select id="power" formControlName="minPower"><option value="">Any power</option><option value="22">22+ kW</option><option value="50">50+ kW</option><option value="100">100+ kW</option><option value="150">150+ kW</option></select></div>
+        <div class="field"><label for="price">Maximum price</label><select id="price" formControlName="maxPrice"><option value="">Any price</option><option value=".30">Up to £0.30</option><option value=".50">Up to £0.50</option><option value=".70">Up to £0.70</option></select></div>
+        <div class="field"><label for="sort">Sort by</label><select id="sort" formControlName="sortBy"><option value="">Station name</option><option value="ratingDesc">Highest rated</option><option value="priceAsc">Lowest price</option><option value="priceDesc">Highest price</option><option value="powerDesc">Highest power</option><option value="cityAsc">City</option></select></div>
+      </div>
+      <div class="filter-actions"><button type="button" class="btn btn-secondary btn-small" (click)="reset()">Clear filters</button><button class="btn btn-primary btn-small" type="submit">Apply filters</button></div>
+    </form>
+
+    <div class="result-bar"><p><strong>{{ total() }}</strong> charging ports found</p><p>Page {{ page() }} of {{ pages() }}</p></div>
+    @if (loading() || error() || !ports().length) {
+      <app-feedback [loading]="loading()" [error]="error()" [empty]="!loading() && !error() && !ports().length" emptyTitle="No ports match these filters" emptyText="Try clearing one or more filters to widen your search." />
+    } @else {
+      <div class="grid grid-3 port-grid">@for (port of ports(); track port._id || port.portId) { <app-port-card [port]="port" /> }</div>
+      <nav class="pagination" aria-label="Charging port results">
+        <button class="icon-button" type="button" (click)="goToPage(page() - 1)" [disabled]="page() === 1" aria-label="Previous page">←</button>
+        <span>{{ page() }} / {{ pages() }}</span>
+        <button class="icon-button" type="button" (click)="goToPage(page() + 1)" [disabled]="page() === pages()" aria-label="Next page">→</button>
+      </nav>
+    }
+  </div>
+</section>

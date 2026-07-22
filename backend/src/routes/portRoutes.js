@@ -1,0 +1,11 @@
+const express = require('express');
+const { getPorts, getPortById, createPort, updatePort, deletePort, getPortStats } = require('../controllers/portController');
+const { protect, adminOnly } = require('../middleware/authMiddleware');
+const router = express.Router();
+router.get('/', getPorts);
+router.get('/stats/summary', getPortStats);
+router.get('/:id', getPortById);
+router.post('/', protect, adminOnly, createPort);
+router.put('/:id', protect, adminOnly, updatePort);
+router.delete('/:id', protect, adminOnly, deletePort);
+module.exports = router;

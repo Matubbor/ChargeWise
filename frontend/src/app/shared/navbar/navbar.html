@@ -1,0 +1,33 @@
+<header class="nav-shell">
+  <nav class="navbar container" aria-label="Primary navigation">
+    <a routerLink="/" class="brand" aria-label="ChargeWise home" (click)="close()">
+      <span class="brand-mark" aria-hidden="true">C</span>
+      <span>Charge<span>Wise</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" (click)="menuOpen.set(!menuOpen())" [attr.aria-expanded]="menuOpen()" aria-controls="nav-links" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="nav-links" id="nav-links" [class.open]="menuOpen()">
+      @if (!auth.isAuthenticated()) {
+        <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="close()">Home</a>
+      } @else {
+        <a routerLink="/dashboard" routerLinkActive="active" (click)="close()">Dashboard</a>
+      }
+      <a routerLink="/ports" routerLinkActive="active" (click)="close()">Charging Ports</a>
+      @if (auth.isAuthenticated()) {
+        <a routerLink="/my-bookings" routerLinkActive="active" (click)="close()">My Bookings</a>
+        @if (auth.isAdmin()) {
+          <a routerLink="/admin/ports" routerLinkActive="active" (click)="close()">Admin Ports</a>
+          <a routerLink="/admin/bookings" routerLinkActive="active" (click)="close()">Admin Bookings</a>
+        }
+        <a routerLink="/profile" routerLinkActive="active" (click)="close()">Profile</a>
+        <button type="button" class="nav-action" (click)="logout()">Logout</button>
+      } @else {
+        <a routerLink="/login" routerLinkActive="active" (click)="close()">Login</a>
+        <a routerLink="/register" class="nav-cta" (click)="close()">Register</a>
+      }
+    </div>
+  </nav>
+</header>

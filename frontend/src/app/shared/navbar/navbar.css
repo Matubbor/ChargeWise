@@ -1,0 +1,20 @@
+.nav-shell { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, .96); border-bottom: 1px solid var(--cw-border); backdrop-filter: blur(12px); }
+.navbar { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+.brand { display: inline-flex; align-items: center; gap: 11px; color: var(--cw-text-primary); font-size: 1.1rem; font-weight: 800; letter-spacing: 0; }
+.brand > span:last-child span { color: var(--gold); }
+.brand-mark { width: 34px; height: 34px; border: 1px solid var(--cw-gold); border-radius: 50%; display: grid; place-items: center; color: var(--cw-gold-dark); background: var(--cw-gold-soft); font-family: var(--font-display); }
+.nav-links { display: flex; align-items: center; gap: 25px; }
+.nav-links a, .nav-action { color: var(--cw-text-secondary); font: inherit; font-size: .86rem; background: none; border: 0; padding: 12px 0; cursor: pointer; transition: color .2s ease, box-shadow .2s ease, border-color .2s ease; white-space: nowrap; }
+.nav-links a:hover, .nav-links a.active, .nav-action:hover { color: var(--cw-gold-dark); }
+.nav-links a.active { box-shadow: inset 0 -2px var(--cw-gold); }
+.nav-links .nav-cta { border: 1px solid var(--cw-gold); color: var(--cw-text-primary); padding: 10px 18px; border-radius: 999px; box-shadow: none; }
+.nav-links .nav-cta:hover { color: #fff; background: var(--cw-gold-dark); border-color: var(--cw-gold-dark); }
+.menu-toggle { display: none; width: 42px; height: 42px; border: 1px solid var(--cw-border); border-radius: 50%; background: var(--cw-surface); padding: 10px; }
+.menu-toggle span { height: 1px; background: var(--cw-text-primary); display: block; margin: 5px 0; }
+@media (max-width: 980px) {
+  .menu-toggle { display: block; }
+  .nav-links { display: none; position: absolute; top: 76px; left: 0; right: 0; padding: 18px 5vw 28px; background: rgba(255, 255, 255, .98); border-bottom: 1px solid var(--cw-border); box-shadow: var(--shadow); flex-direction: column; align-items: stretch; gap: 0; }
+  .nav-links.open { display: flex; }
+  .nav-links a, .nav-action { text-align: left; padding: 14px 4px; width: 100%; }
+  .nav-links .nav-cta { text-align: center; margin-top: 8px; }
+}

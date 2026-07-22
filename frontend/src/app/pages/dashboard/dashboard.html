@@ -1,0 +1,60 @@
+<section class="dashboard-page">
+  <div class="container">
+    <div class="dashboard-header">
+      <div><span class="eyebrow">{{ auth.isAdmin() ? 'ChargeWise control centre' : 'Personal charging cockpit' }}</span><h1>Good to see you, <span>{{ firstName() }}.</span></h1><p>{{ auth.isAdmin() ? 'A live view of network performance and customer operations.' : 'Here’s what is happening across your electric journey.' }}</p></div>
+      <a class="btn btn-primary" routerLink="/ports">Find a charger</a>
+    </div>
+    @if (loading() || error() || !data()) {
+      <app-feedback [loading]="loading()" [error]="error()" [empty]="!loading() && !error() && !data()" />
+    } @else if (data(); as dashboard) {
+      <div class="grid grid-4 stat-grid">
+        @if (auth.isAdmin()) {
+          <app-stat-card eyebrow="Total ports" [value]="dashboard.stats.totalPorts" detail="Across the live network" icon="⌁" />
+          <app-stat-card eyebrow="Available ports" [value]="dashboard.stats.availablePorts" detail="Ready for drivers now" icon="⚡" />
+          <app-stat-card eyebrow="Total bookings" [value]="dashboard.bookings.length" detail="All recorded sessions" icon="◇" />
+          <app-stat-card eyebrow="Pending requests" [value]="pendingCount()" detail="Awaiting operational action" icon="◷" />
+        } @else {
+          <app-stat-card eyebrow="Available ports" [value]="dashboard.stats.availablePorts" detail="Ready across the network" icon="⚡" />
+          <app-stat-card eyebrow="My bookings" [value]="dashboard.bookings.length" detail="All charging sessions" icon="◇" />
+          <app-stat-card eyebrow="Upcoming sessions" [value]="upcoming().length" detail="Confirmed or pending" icon="↗" />
+          <app-stat-card eyebrow="Average wait" [value]="averageWait() + ' min'" detail="Across visible network ports" icon="◷" />
+        }
+      </div>
+
+      <div class="dashboard-grid">
+        <section class="panel activity-panel">
+          <div class="panel-title"><div><span class="eyebrow">Recent activity</span><h2>Charging sessions</h2></div><a routerLink="/my-bookings">View all →</a></div>
+          @if (dashboard.bookings.length) {
+            <div class="activity-list">@for (booking of recent(dashboard.bookings); track booking._id) {
+              <article><div class="activity-icon">⚡</div><div><strong>{{ booking.stationName || booking.portId }}</strong><span>{{ booking.bookingDate | date:'d MMM y' }} · {{ booking.startTime }}</span></div><span class="status" [attr.data-status]="booking.status">{{ booking.status }}</span><b>{{ booking.estimatedCost || 0 | currency:'GBP' }}</b></article>
+            }</div>
+          } @else { <div class="inline-empty"><p>No booking activity yet.</p><a routerLink="/ports">Explore charging ports</a></div> }
+        </section>
+
+        <section class="panel upcoming-panel">
+          <div class="panel-title"><div><span class="eyebrow">Next on the road</span><h2>Upcoming</h2></div></div>
+          @if (upcoming().length) {
+            @for (booking of upcoming(); track booking._id) { <article class="upcoming-card"><div class="date-block"><strong>{{ booking.bookingDate | date:'dd' }}</strong><span>{{ booking.bookingDate | date:'MMM' }}</span></div><div><strong>{{ booking.stationName }}</strong><p>{{ booking.startTime }}–{{ booking.endTime }} · {{ booking.vehicleRegistration }}</p></div></article> }
+          } @else { <div class="inline-empty"><p>No upcoming charging sessions.</p><a routerLink="/ports">Book your next charge</a></div> }
+        </section>
+
+        <section class="quick-panel">
+          <span class="eyebrow">Quick actions</span><h2>Where next?</h2>
+          <div class="quick-grid">
+            <a routerLink="/ports"><span>⌖</span><strong>Explore ports</strong><small>Find live availability</small></a>
+            <a routerLink="/my-bookings"><span>◷</span><strong>My bookings</strong><small>Manage your sessions</small></a>
+            @if (auth.isAdmin()) { <a routerLink="/admin/ports"><span>＋</span><strong>Manage ports</strong><small>Network CRUD controls</small></a> }
+            @else { <a routerLink="/profile"><span>◇</span><strong>My profile</strong><small>View account details</small></a> }
+          </div>
+        </section>
+
+        <section class="panel notification-panel">
+          <div class="panel-title"><div><span class="eyebrow">Network pulse</span><h2>Notifications</h2></div></div>
+          <div class="notice"><span class="notice-dot live"></span><div><strong>{{ dashboard.stats.availablePorts }} ports ready</strong><p>Live availability across {{ dashboard.stats.cities.length }} cities.</p></div></div>
+          @if (pendingCount()) { <div class="notice"><span class="notice-dot pending"></span><div><strong>{{ pendingCount() }} pending {{ pendingCount() === 1 ? 'booking' : 'bookings' }}</strong><p>{{ auth.isAdmin() ? 'Review these in Admin Bookings.' : 'Your pending sessions are awaiting confirmation.' }}</p></div></div> }
+          @if (!pendingCount()) { <div class="notice"><span class="notice-dot live"></span><div><strong>All caught up</strong><p>There are no pending booking actions.</p></div></div> }
+        </section>
+      </div>
+    }
+  </div>
+</section>

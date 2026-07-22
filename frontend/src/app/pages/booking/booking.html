@@ -1,0 +1,46 @@
+<section class="page booking-page">
+  <div class="container">
+    <a routerLink="/ports" class="back-link">← Back to charging ports</a>
+    @if (loading() || (!port() && !booking())) {
+      <app-feedback [loading]="loading()" [error]="error()" [empty]="!loading() && !error() && !port()" />
+    } @else if (booking(); as confirmed) {
+      <div class="confirmation-card">
+        <span class="confirmation-icon">✓</span><span class="eyebrow">Booking confirmed</span><h1>You’re ready to charge.</h1>
+        <p>Your session at {{ confirmed.stationName }} is secured. You can manage it at any time from My Bookings.</p>
+        <div class="confirmation-details">
+          <div><span>Date</span><strong>{{ confirmed.bookingDate | date:'EEE, d MMM y' }}</strong></div>
+          <div><span>Time</span><strong>{{ confirmed.startTime }}–{{ confirmed.endTime }}</strong></div>
+          <div><span>Vehicle</span><strong>{{ confirmed.vehicleRegistration }}</strong></div>
+          <div><span>Estimated cost</span><strong>{{ confirmed.estimatedCost || 0 | currency:'GBP' }}</strong></div>
+        </div>
+        <div class="confirmation-actions"><a class="btn btn-primary" routerLink="/my-bookings">View my bookings</a><a class="btn btn-secondary" routerLink="/ports">Find another charger</a></div>
+      </div>
+    } @else if (port(); as item) {
+      <div class="page-header"><div><span class="eyebrow">Reserve a charging session</span><h1>Plan your <span class="gold-text">charge.</span></h1><p>Choose a date and time, then review the details before confirming.</p></div></div>
+      <div class="booking-grid">
+        <form class="panel booking-form" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+          <span class="step-label">01 · SESSION</span><h2>When are you charging?</h2>
+          @if (error()) { <div class="form-message error" role="alert">{{ error() }}</div> }
+          <div class="form-grid">
+            <div class="field full"><label for="date">Charging date</label><input id="date" type="date" formControlName="bookingDate" [min]="minDate"></div>
+            <div class="field"><label for="start">Start time</label><input id="start" type="time" formControlName="startTime"></div>
+            <div class="field"><label for="end">End time</label><input id="end" type="time" formControlName="endTime"></div>
+            @if (form.touched && form.hasError('invalidTimeRange')) { <p class="field-error full">End time must be later than start time.</p> }
+          </div>
+          <span class="step-label vehicle-step">02 · VEHICLE</span><h2>What are you driving?</h2>
+          <div class="form-grid">
+            <div class="field"><label for="registration">Vehicle registration</label><input id="registration" formControlName="vehicleRegistration" maxlength="15" placeholder="e.g. CW24 EV"></div>
+            <div class="field"><label for="vehicle">Vehicle type</label><select id="vehicle" formControlName="vehicleType"><option>Car</option><option>Van</option><option>Motorcycle</option><option>Other</option></select></div>
+          </div>
+          <button class="btn btn-primary confirm-button" type="submit" [disabled]="submitting() || item.availabilityStatus !== 'Available'">{{ submitting() ? 'Confirming…' : 'Confirm booking' }}</button>
+        </form>
+        <aside class="summary-card">
+          <span class="eyebrow">Booking summary</span><h3>{{ item.stationName }}</h3><p>{{ item.address }}, {{ item.city }}</p>
+          <div class="summary-visual"><span>⚡</span><strong>{{ item.powerKw || 0 }} kW</strong><small>{{ item.connectorType }}</small></div>
+          <dl><div><dt>Port status</dt><dd><span class="status" [attr.data-status]="item.availabilityStatus">{{ item.availabilityStatus }}</span></dd></div><div><dt>Price</dt><dd>{{ item.pricePerKwh || 0 | currency:'GBP':'symbol':'1.2-2' }}/kWh</dd></div><div><dt>Selected date</dt><dd>{{ form.controls.bookingDate.value | date:'d MMM y' }}</dd></div><div><dt>Selected time</dt><dd>{{ form.controls.startTime.value || '—' }} {{ form.controls.endTime.value ? '– ' + form.controls.endTime.value : '' }}</dd></div></dl>
+          <p class="estimate">The backend calculates estimated cost from the port’s live price and power when you confirm.</p>
+        </aside>
+      </div>
+    }
+  </div>
+</section>

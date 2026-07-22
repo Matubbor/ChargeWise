@@ -1,0 +1,27 @@
+<section class="page">
+  <div class="container">
+    <div class="page-header"><div><span class="eyebrow">Your charging schedule</span><h1>My <span class="gold-text">bookings.</span></h1><p>Review upcoming sessions, booking details and past charging activity.</p></div><a class="btn btn-primary" routerLink="/ports">Book a session</a></div>
+    @if (error() && bookings().length) { <div class="form-message error" role="alert">{{ error() }}</div> }
+    @if (loading() || (!bookings().length && error()) || !bookings().length) {
+      <app-feedback [loading]="loading()" [error]="bookings().length ? '' : error()" [empty]="!loading() && !error() && !bookings().length" emptyTitle="No charging sessions yet" emptyText="Explore the live network and reserve your first ChargeWise session." />
+    } @else {
+      <div class="booking-list">
+        @for (booking of bookings(); track booking._id) {
+          <article class="booking-card">
+            <div class="booking-date"><strong>{{ booking.bookingDate | date:'dd' }}</strong><span>{{ booking.bookingDate | date:'MMM' }}</span></div>
+            <div class="booking-core"><span class="eyebrow">{{ booking.city || 'ChargeWise network' }}</span><h2>{{ booking.stationName || booking.portId }}</h2><p>{{ booking.startTime }}–{{ booking.endTime }} · {{ booking.vehicleRegistration }}</p></div>
+            <div class="booking-cost"><span>Estimated</span><strong>{{ booking.estimatedCost || 0 | currency:'GBP' }}</strong></div>
+            <span class="status" [attr.data-status]="booking.status">{{ booking.status }}</span>
+            <div class="booking-actions">
+              <button class="btn btn-secondary btn-small" type="button" (click)="expandedId.set(expandedId() === booking._id ? '' : booking._id)">{{ expandedId() === booking._id ? 'Hide details' : 'View details' }}</button>
+              @if (booking.status === 'Confirmed' || booking.status === 'Pending') { <button class="btn btn-danger btn-small" type="button" (click)="cancel(booking)" [disabled]="actionId() === booking._id">{{ actionId() === booking._id ? 'Cancelling…' : 'Cancel' }}</button> }
+            </div>
+            @if (expandedId() === booking._id) {
+              <div class="booking-details"><div><span>Booking ID</span><strong>{{ booking._id }}</strong></div><div><span>Port</span><strong>{{ booking.portId }}</strong></div><div><span>Vehicle type</span><strong>{{ booking.vehicleType || 'Car' }}</strong></div><div><span>Booked</span><strong>{{ booking.createdAt | date:'d MMM y, HH:mm' }}</strong></div></div>
+            }
+          </article>
+        }
+      </div>
+    }
+  </div>
+</section>

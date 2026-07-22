@@ -1,0 +1,76 @@
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">The intelligent charging network</span>
+      <h1>Power your journey.<br><span>Own the road.</span></h1>
+      <p>Discover high-performance charging, reserve your perfect slot and move through every journey with confidence.</p>
+      <div class="hero-actions">
+        <a routerLink="/ports" class="btn btn-primary">Find chargers <span>↗</span></a>
+        <a routerLink="/register" class="btn btn-secondary">Create account</a>
+      </div>
+      <div class="trust-line"><span></span> Live availability from the ChargeWise network</div>
+    </div>
+    <div class="hero-cockpit" aria-label="ChargeWise charging network preview">
+      <div class="orbital orbital-one"></div><div class="orbital orbital-two"></div>
+      <div class="energy-core"><span>⚡</span><strong>{{ stats()?.availablePorts ?? '—' }}</strong><small>PORTS READY</small></div>
+      <div class="telemetry t-one"><span>NETWORK</span><strong>{{ stats()?.totalPorts ?? '—' }} connected</strong></div>
+      <div class="telemetry t-two"><span>MAX POWER</span><strong>{{ stats()?.priceStats?.maxPower ?? '—' }} kW</strong></div>
+      <div class="road"></div>
+    </div>
+  </div>
+</section>
+
+<section class="network-strip" aria-label="Live network statistics">
+  <div class="container">
+    @if (loading()) {
+      <div class="stats-loading"><span class="spinner"></span> Loading live network data…</div>
+    } @else if (stats(); as live) {
+      <div class="network-stats">
+        <div><strong>{{ live.totalPorts }}</strong><span>Network ports</span></div>
+        <div><strong>{{ live.availablePorts }}</strong><span>Available now</span></div>
+        <div><strong>{{ live.cities.length }}</strong><span>Cities covered</span></div>
+        <div><strong>{{ live.priceStats.averagePrice || 0 | currency:'GBP':'symbol':'1.2-2' }}</strong><span>Average per kWh</span></div>
+      </div>
+    } @else {
+      <p class="stats-loading">{{ error() }}</p>
+    }
+  </div>
+</section>
+
+<section class="section section-light">
+  <div class="container">
+    <div class="section-heading">
+      <div><span class="eyebrow">Designed around your drive</span><h2>Charging, refined.</h2></div>
+      <p>From discovery to departure, ChargeWise turns every step into one fluid, considered experience.</p>
+    </div>
+    <div class="experience-grid">
+      <article><span class="feature-number">01</span><div class="feature-icon">⌖</div><h3>Live discovery</h3><p>Search real stations by city, connector, power and current availability.</p></article>
+      <article><span class="feature-number">02</span><div class="feature-icon">◷</div><h3>Effortless booking</h3><p>Choose a date and time, review your session and reserve in moments.</p></article>
+      <article><span class="feature-number">03</span><div class="feature-icon">◇</div><h3>Complete control</h3><p>Track upcoming sessions, costs and status from one personal cockpit.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container">
+    <div class="section-heading">
+      <div><span class="eyebrow">Available now</span><h2>Ready when you are.</h2></div>
+      <a routerLink="/ports" class="text-link">Explore all chargers <span>→</span></a>
+    </div>
+    @if (loading() || error() || !featured().length) {
+      <app-feedback [loading]="loading()" [error]="error()" [empty]="!loading() && !error() && !featured().length" emptyTitle="No ports currently available" emptyText="Check the full network for updated availability." />
+    } @else {
+      <div class="grid grid-3">
+        @for (port of featured(); track port._id || port.portId) { <app-port-card [port]="port" /> }
+      </div>
+    }
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container cta-card">
+    <div><span class="eyebrow">Your next charge starts here</span><h2>Drive electric.<br>Think effortless.</h2></div>
+    <div><p>Create your ChargeWise account and make the charging network yours.</p><a routerLink="/register" class="btn btn-primary">Join ChargeWise</a></div>
+  </div>
+</section>
