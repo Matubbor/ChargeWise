@@ -1,0 +1,7 @@
+
+.DS_Store
+backend/.env
+backend/.env.save
+frontend/.env
+.env
+node_modules/
