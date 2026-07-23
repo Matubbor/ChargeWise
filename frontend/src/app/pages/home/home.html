@@ -71,6 +71,14 @@
 <section class="cta-section">
   <div class="container cta-card">
     <div><span class="eyebrow">Your next charge starts here</span><h2>Drive electric.<br>Think effortless.</h2></div>
-    <div><p>Create your ChargeWise account and make the charging network yours.</p><a routerLink="/register" class="btn btn-primary">Join ChargeWise</a></div>
+    <div>
+      <p>Find, book and manage EV charging sessions across the UK.</p>
+      <a
+        [routerLink]="heroCtaRoute"
+        class="btn btn-primary"
+      >
+        {{ heroCtaLabel }}
+      </a>
+    </div>
   </div>
 </section>

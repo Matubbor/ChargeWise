@@ -5,6 +5,7 @@ import { forkJoin } from 'rxjs';
 import { PortCard } from '../../components/port-card/port-card';
 import { Port, PortStats } from '../../models/port.model';
 import { apiErrorMessage } from '../../services/api-utils';
+import { AuthService } from '../../services/auth.service';
 import { PortService } from '../../services/port.service';
 import { Feedback } from '../../shared/feedback/feedback';
 
@@ -17,10 +18,35 @@ import { Feedback } from '../../shared/feedback/feedback';
 })
 export class Home implements OnInit {
   private readonly portsService = inject(PortService);
+  private readonly auth = inject(AuthService);
   readonly stats = signal<PortStats | null>(null);
   readonly featured = signal<Port[]>([]);
   readonly loading = signal(true);
   readonly error = signal('');
+
+  get heroCtaLabel(): string {
+    if (this.auth.isAdmin()) {
+      return 'Manage charging ports';
+    }
+
+    if (this.auth.isAuthenticated()) {
+      return 'Explore charging ports';
+    }
+
+    return 'Join ChargeWise';
+  }
+
+  get heroCtaRoute(): string {
+    if (this.auth.isAdmin()) {
+      return '/admin/ports';
+    }
+
+    if (this.auth.isAuthenticated()) {
+      return '/ports';
+    }
+
+    return '/register';
+  }
 
   ngOnInit(): void {
     forkJoin({

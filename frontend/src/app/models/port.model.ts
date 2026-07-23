@@ -1,4 +1,8 @@
-export type PortStatus = 'Available' | 'In Use' | 'Reserved' | 'Out of Service';
+export type PortStatus =
+  | 'Available'
+  | 'In Use'
+  | 'Reserved'
+  | 'Out of Service';
 
 export interface GeoLocation {
   type: 'Point';
@@ -15,6 +19,7 @@ export interface Port {
   city?: string;
   county?: string;
   postcode?: string;
+  imageUrl?: string;
   location: GeoLocation;
   portNumber?: number;
   connectorType?: string;

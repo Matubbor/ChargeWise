@@ -1,4 +1,4 @@
-<header class="nav-shell">
+<header class="nav-shell" [class.menu-open]="menuOpen()">
   <nav class="navbar container" aria-label="Primary navigation">
     <a routerLink="/" class="brand" aria-label="ChargeWise home" (click)="close()">
       <span class="brand-mark" aria-hidden="true">C</span>
@@ -17,10 +17,10 @@
       }
       <a routerLink="/ports" routerLinkActive="active" (click)="close()">Charging Ports</a>
       @if (auth.isAuthenticated()) {
-        <a routerLink="/my-bookings" routerLinkActive="active" (click)="close()">My Bookings</a>
         @if (auth.isAdmin()) {
           <a routerLink="/admin/ports" routerLinkActive="active" (click)="close()">Admin Ports</a>
-          <a routerLink="/admin/bookings" routerLinkActive="active" (click)="close()">Admin Bookings</a>
+        } @else {
+          <a routerLink="/my-bookings" routerLinkActive="active" (click)="close()">My Bookings</a>
         }
         <a routerLink="/profile" routerLinkActive="active" (click)="close()">Profile</a>
         <button type="button" class="nav-action" (click)="logout()">Logout</button>
@@ -30,4 +30,13 @@
       }
     </div>
   </nav>
+  @if (menuOpen()) {
+    <button
+      class="nav-backdrop"
+      type="button"
+      aria-label="Close navigation menu"
+      tabindex="-1"
+      (click)="close()"
+    ></button>
+  }
 </header>
